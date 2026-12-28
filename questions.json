@@ -1,0 +1,12 @@
+
+{
+  "app": "DEEPAK BSEB",
+  "class": 12,
+  "board": "Bihar School Examination Board",
+  "language": ["English", "Hindi"],
+  "question_bank": {
+    "History": [],
+    "Political Science": [],
+    "Geography": []
+  }
+}
