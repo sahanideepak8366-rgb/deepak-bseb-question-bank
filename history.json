@@ -316,3 +316,4822 @@
     }
   ]
 }
+{
+  "app": "DEEPAK BSEB",
+  "class": 12,
+  "board": "Bihar School Examination Board",
+  "subject": "History",
+  "chapter": "Bricks, Beads and Bones: The Harappan Civilisation",
+  "chapter_hi": "ईंटें, मनके तथा अस्थियाँ: हड़प्पा सभ्यता",
+  "language": [
+    "English",
+    "Hindi"
+  ],
+  "questions_count": 150,
+  "target_questions_per_chapter": 150,
+  "verified_pyq_count": 4,
+  "original_practice_count": 146,
+  "note": "Only entries marked Verified PYQ carry an exam year and source note. Other entries are original board-style practice questions and must not be represented as actual past-paper questions.",
+  "questions": [
+    {
+      "id": "HIST-01-001",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "The Great Bath was found at which site?",
+      "question_hi": "विशाल स्नानागार किस स्थल पर मिला था?",
+      "options": {
+        "A": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "B": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "C": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "D": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "The Great Bath is a well-known structure at Mohenjo-daro.",
+      "explanation_hi": "विशाल स्नानागार मोहनजोदड़ो का प्रसिद्ध निर्माण है।"
+    },
+    {
+      "id": "HIST-01-002",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: The Great Bath was found at which site?",
+      "question_hi": "सही उत्तर चुनें: विशाल स्नानागार किस स्थल पर मिला था?",
+      "options": {
+        "A": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "B": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "C": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "D": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "The Great Bath is a well-known structure at Mohenjo-daro.",
+      "explanation_hi": "विशाल स्नानागार मोहनजोदड़ो का प्रसिद्ध निर्माण है।"
+    },
+    {
+      "id": "HIST-01-003",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. The Great Bath was found at which site?",
+      "question_hi": "सही विकल्प पहचानें। विशाल स्नानागार किस स्थल पर मिला था?",
+      "options": {
+        "A": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "B": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "C": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "D": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "The Great Bath is a well-known structure at Mohenjo-daro.",
+      "explanation_hi": "विशाल स्नानागार मोहनजोदड़ो का प्रसिद्ध निर्माण है।"
+    },
+    {
+      "id": "HIST-01-004",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which site is associated with a dockyard?",
+      "question_hi": "कौन-सा स्थल गोदीवाड़े से जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "B": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "C": {
+          "en": "Banawali",
+          "hi": "बनावली"
+        },
+        "D": {
+          "en": "Rakhigarhi",
+          "hi": "राखीगढ़ी"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Lothal is associated with a structure interpreted as a dockyard.",
+      "explanation_hi": "लोथल में एक ऐसा निर्माण मिला है जिसे गोदीवाड़ा माना जाता है।"
+    },
+    {
+      "id": "HIST-01-005",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which site is associated with a dockyard?",
+      "question_hi": "सही उत्तर चुनें: कौन-सा स्थल गोदीवाड़े से जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "B": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "C": {
+          "en": "Banawali",
+          "hi": "बनावली"
+        },
+        "D": {
+          "en": "Rakhigarhi",
+          "hi": "राखीगढ़ी"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Lothal is associated with a structure interpreted as a dockyard.",
+      "explanation_hi": "लोथल में एक ऐसा निर्माण मिला है जिसे गोदीवाड़ा माना जाता है।"
+    },
+    {
+      "id": "HIST-01-006",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which site is associated with a dockyard?",
+      "question_hi": "सही विकल्प पहचानें। कौन-सा स्थल गोदीवाड़े से जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "B": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "C": {
+          "en": "Banawali",
+          "hi": "बनावली"
+        },
+        "D": {
+          "en": "Rakhigarhi",
+          "hi": "राखीगढ़ी"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Lothal is associated with a structure interpreted as a dockyard.",
+      "explanation_hi": "लोथल में एक ऐसा निर्माण मिला है जिसे गोदीवाड़ा माना जाता है।"
+    },
+    {
+      "id": "HIST-01-007",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Verified PYQ",
+      "exam_year": "2021, 2023",
+      "source_note": "BSEB objective papers; repeated question listed in chapter-wise past-paper analysis",
+      "question_en": "Where is Kalibangan located?",
+      "question_hi": "कालीबंगा कहाँ स्थित है?",
+      "options": {
+        "A": {
+          "en": "Gujarat",
+          "hi": "गुजरात"
+        },
+        "B": {
+          "en": "Haryana",
+          "hi": "हरियाणा"
+        },
+        "C": {
+          "en": "Rajasthan",
+          "hi": "राजस्थान"
+        },
+        "D": {
+          "en": "Punjab",
+          "hi": "पंजाब"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Kalibangan is in Rajasthan.",
+      "explanation_hi": "कालीबंगा राजस्थान में स्थित है।"
+    },
+    {
+      "id": "HIST-01-008",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Where is Kalibangan located?",
+      "question_hi": "सही उत्तर चुनें: कालीबंगा कहाँ स्थित है?",
+      "options": {
+        "A": {
+          "en": "Rajasthan",
+          "hi": "राजस्थान"
+        },
+        "B": {
+          "en": "Gujarat",
+          "hi": "गुजरात"
+        },
+        "C": {
+          "en": "Punjab",
+          "hi": "पंजाब"
+        },
+        "D": {
+          "en": "Haryana",
+          "hi": "हरियाणा"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Kalibangan is in Rajasthan.",
+      "explanation_hi": "कालीबंगा राजस्थान में स्थित है।"
+    },
+    {
+      "id": "HIST-01-009",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Where is Kalibangan located?",
+      "question_hi": "सही विकल्प पहचानें। कालीबंगा कहाँ स्थित है?",
+      "options": {
+        "A": {
+          "en": "Punjab",
+          "hi": "पंजाब"
+        },
+        "B": {
+          "en": "Rajasthan",
+          "hi": "राजस्थान"
+        },
+        "C": {
+          "en": "Gujarat",
+          "hi": "गुजरात"
+        },
+        "D": {
+          "en": "Haryana",
+          "hi": "हरियाणा"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Kalibangan is in Rajasthan.",
+      "explanation_hi": "कालीबंगा राजस्थान में स्थित है।"
+    },
+    {
+      "id": "HIST-01-010",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Verified PYQ",
+      "exam_year": "2021, 2023",
+      "source_note": "BSEB objective papers; repeated question listed in chapter-wise past-paper analysis",
+      "question_en": "Who is called the father of Indian archaeology?",
+      "question_hi": "भारतीय पुरातत्व का जनक किसे कहा जाता है?",
+      "options": {
+        "A": {
+          "en": "Daya Ram Sahni",
+          "hi": "दयाराम साहनी"
+        },
+        "B": {
+          "en": "John Marshall",
+          "hi": "जॉन मार्शल"
+        },
+        "C": {
+          "en": "R. D. Banerji",
+          "hi": "राखालदास बनर्जी"
+        },
+        "D": {
+          "en": "Alexander Cunningham",
+          "hi": "अलेक्ज़ेंडर कनिंघम"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Alexander Cunningham is widely known as the father of Indian archaeology.",
+      "explanation_hi": "अलेक्ज़ेंडर कनिंघम को व्यापक रूप से भारतीय पुरातत्व का जनक कहा जाता है।"
+    },
+    {
+      "id": "HIST-01-011",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Who is called the father of Indian archaeology?",
+      "question_hi": "सही उत्तर चुनें: भारतीय पुरातत्व का जनक किसे कहा जाता है?",
+      "options": {
+        "A": {
+          "en": "John Marshall",
+          "hi": "जॉन मार्शल"
+        },
+        "B": {
+          "en": "Alexander Cunningham",
+          "hi": "अलेक्ज़ेंडर कनिंघम"
+        },
+        "C": {
+          "en": "R. D. Banerji",
+          "hi": "राखालदास बनर्जी"
+        },
+        "D": {
+          "en": "Daya Ram Sahni",
+          "hi": "दयाराम साहनी"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Alexander Cunningham is widely known as the father of Indian archaeology.",
+      "explanation_hi": "अलेक्ज़ेंडर कनिंघम को व्यापक रूप से भारतीय पुरातत्व का जनक कहा जाता है।"
+    },
+    {
+      "id": "HIST-01-012",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Who is called the father of Indian archaeology?",
+      "question_hi": "सही विकल्प पहचानें। भारतीय पुरातत्व का जनक किसे कहा जाता है?",
+      "options": {
+        "A": {
+          "en": "R. D. Banerji",
+          "hi": "राखालदास बनर्जी"
+        },
+        "B": {
+          "en": "John Marshall",
+          "hi": "जॉन मार्शल"
+        },
+        "C": {
+          "en": "Daya Ram Sahni",
+          "hi": "दयाराम साहनी"
+        },
+        "D": {
+          "en": "Alexander Cunningham",
+          "hi": "अलेक्ज़ेंडर कनिंघम"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Alexander Cunningham is widely known as the father of Indian archaeology.",
+      "explanation_hi": "अलेक्ज़ेंडर कनिंघम को व्यापक रूप से भारतीय पुरातत्व का जनक कहा जाता है।"
+    },
+    {
+      "id": "HIST-01-013",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Who led the excavation at Harappa in 1921?",
+      "question_hi": "1921 में हड़प्पा के उत्खनन का नेतृत्व किसने किया?",
+      "options": {
+        "A": {
+          "en": "Daya Ram Sahni",
+          "hi": "दयाराम साहनी"
+        },
+        "B": {
+          "en": "S. R. Rao",
+          "hi": "एस. आर. राव"
+        },
+        "C": {
+          "en": "John Marshall",
+          "hi": "जॉन मार्शल"
+        },
+        "D": {
+          "en": "R. D. Banerji",
+          "hi": "राखालदास बनर्जी"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Daya Ram Sahni led the 1921 excavation at Harappa.",
+      "explanation_hi": "दयाराम साहनी ने 1921 में हड़प्पा के उत्खनन का नेतृत्व किया।"
+    },
+    {
+      "id": "HIST-01-014",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Who led the excavation at Harappa in 1921?",
+      "question_hi": "सही उत्तर चुनें: 1921 में हड़प्पा के उत्खनन का नेतृत्व किसने किया?",
+      "options": {
+        "A": {
+          "en": "R. D. Banerji",
+          "hi": "राखालदास बनर्जी"
+        },
+        "B": {
+          "en": "S. R. Rao",
+          "hi": "एस. आर. राव"
+        },
+        "C": {
+          "en": "Daya Ram Sahni",
+          "hi": "दयाराम साहनी"
+        },
+        "D": {
+          "en": "John Marshall",
+          "hi": "जॉन मार्शल"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Daya Ram Sahni led the 1921 excavation at Harappa.",
+      "explanation_hi": "दयाराम साहनी ने 1921 में हड़प्पा के उत्खनन का नेतृत्व किया।"
+    },
+    {
+      "id": "HIST-01-015",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Who led the excavation at Harappa in 1921?",
+      "question_hi": "सही विकल्प पहचानें। 1921 में हड़प्पा के उत्खनन का नेतृत्व किसने किया?",
+      "options": {
+        "A": {
+          "en": "S. R. Rao",
+          "hi": "एस. आर. राव"
+        },
+        "B": {
+          "en": "John Marshall",
+          "hi": "जॉन मार्शल"
+        },
+        "C": {
+          "en": "Daya Ram Sahni",
+          "hi": "दयाराम साहनी"
+        },
+        "D": {
+          "en": "R. D. Banerji",
+          "hi": "राखालदास बनर्जी"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Daya Ram Sahni led the 1921 excavation at Harappa.",
+      "explanation_hi": "दयाराम साहनी ने 1921 में हड़प्पा के उत्खनन का नेतृत्व किया।"
+    },
+    {
+      "id": "HIST-01-016",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Verified PYQ",
+      "exam_year": "2025",
+      "source_note": "BSEB History 2025 paper, Set F, Q49",
+      "question_en": "Who was the Director General of the ASI during the major excavations of Harappa and Mohenjo-daro?",
+      "question_hi": "हड़प्पा और मोहनजोदड़ो के प्रमुख उत्खननों के समय एएसआई के महानिदेशक कौन थे?",
+      "options": {
+        "A": {
+          "en": "S. R. Rao",
+          "hi": "एस. आर. राव"
+        },
+        "B": {
+          "en": "John Marshall",
+          "hi": "जॉन मार्शल"
+        },
+        "C": {
+          "en": "Alexander Cunningham",
+          "hi": "अलेक्ज़ेंडर कनिंघम"
+        },
+        "D": {
+          "en": "R. E. M. Wheeler",
+          "hi": "आर. ई. एम. व्हीलर"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "John Marshall was Director General of the Archaeological Survey of India during the early major excavations.",
+      "explanation_hi": "प्रारंभिक प्रमुख उत्खननों के समय जॉन मार्शल भारतीय पुरातत्व सर्वेक्षण के महानिदेशक थे।"
+    },
+    {
+      "id": "HIST-01-017",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Who was the Director General of the ASI during the major excavations of Harappa and Mohenjo-daro?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पा और मोहनजोदड़ो के प्रमुख उत्खननों के समय एएसआई के महानिदेशक कौन थे?",
+      "options": {
+        "A": {
+          "en": "S. R. Rao",
+          "hi": "एस. आर. राव"
+        },
+        "B": {
+          "en": "John Marshall",
+          "hi": "जॉन मार्शल"
+        },
+        "C": {
+          "en": "Alexander Cunningham",
+          "hi": "अलेक्ज़ेंडर कनिंघम"
+        },
+        "D": {
+          "en": "R. E. M. Wheeler",
+          "hi": "आर. ई. एम. व्हीलर"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "John Marshall was Director General of the Archaeological Survey of India during the early major excavations.",
+      "explanation_hi": "प्रारंभिक प्रमुख उत्खननों के समय जॉन मार्शल भारतीय पुरातत्व सर्वेक्षण के महानिदेशक थे।"
+    },
+    {
+      "id": "HIST-01-018",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Who was the Director General of the ASI during the major excavations of Harappa and Mohenjo-daro?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पा और मोहनजोदड़ो के प्रमुख उत्खननों के समय एएसआई के महानिदेशक कौन थे?",
+      "options": {
+        "A": {
+          "en": "S. R. Rao",
+          "hi": "एस. आर. राव"
+        },
+        "B": {
+          "en": "John Marshall",
+          "hi": "जॉन मार्शल"
+        },
+        "C": {
+          "en": "Alexander Cunningham",
+          "hi": "अलेक्ज़ेंडर कनिंघम"
+        },
+        "D": {
+          "en": "R. E. M. Wheeler",
+          "hi": "आर. ई. एम. व्हीलर"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "John Marshall was Director General of the Archaeological Survey of India during the early major excavations.",
+      "explanation_hi": "प्रारंभिक प्रमुख उत्खननों के समय जॉन मार्शल भारतीय पुरातत्व सर्वेक्षण के महानिदेशक थे।"
+    },
+    {
+      "id": "HIST-01-019",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Verified PYQ",
+      "exam_year": "2026",
+      "source_note": "BSEB History 2026 paper, Set I, Q41",
+      "question_en": "Who began excavations at Lothal in 1955?",
+      "question_hi": "1955 में लोथल का उत्खनन किसने शुरू किया?",
+      "options": {
+        "A": {
+          "en": "Daya Ram Sahni",
+          "hi": "दयाराम साहनी"
+        },
+        "B": {
+          "en": "R. D. Banerji",
+          "hi": "राखालदास बनर्जी"
+        },
+        "C": {
+          "en": "B. B. Lal",
+          "hi": "बी. बी. लाल"
+        },
+        "D": {
+          "en": "S. R. Rao",
+          "hi": "एस. आर. राव"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "S. R. Rao led the excavations at Lothal beginning in 1955.",
+      "explanation_hi": "एस. आर. राव ने 1955 से लोथल के उत्खनन का नेतृत्व किया।"
+    },
+    {
+      "id": "HIST-01-020",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Who began excavations at Lothal in 1955?",
+      "question_hi": "सही उत्तर चुनें: 1955 में लोथल का उत्खनन किसने शुरू किया?",
+      "options": {
+        "A": {
+          "en": "S. R. Rao",
+          "hi": "एस. आर. राव"
+        },
+        "B": {
+          "en": "Daya Ram Sahni",
+          "hi": "दयाराम साहनी"
+        },
+        "C": {
+          "en": "R. D. Banerji",
+          "hi": "राखालदास बनर्जी"
+        },
+        "D": {
+          "en": "B. B. Lal",
+          "hi": "बी. बी. लाल"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "S. R. Rao led the excavations at Lothal beginning in 1955.",
+      "explanation_hi": "एस. आर. राव ने 1955 से लोथल के उत्खनन का नेतृत्व किया।"
+    },
+    {
+      "id": "HIST-01-021",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Who began excavations at Lothal in 1955?",
+      "question_hi": "सही विकल्प पहचानें। 1955 में लोथल का उत्खनन किसने शुरू किया?",
+      "options": {
+        "A": {
+          "en": "B. B. Lal",
+          "hi": "बी. बी. लाल"
+        },
+        "B": {
+          "en": "R. D. Banerji",
+          "hi": "राखालदास बनर्जी"
+        },
+        "C": {
+          "en": "Daya Ram Sahni",
+          "hi": "दयाराम साहनी"
+        },
+        "D": {
+          "en": "S. R. Rao",
+          "hi": "एस. आर. राव"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "S. R. Rao led the excavations at Lothal beginning in 1955.",
+      "explanation_hi": "एस. आर. राव ने 1955 से लोथल के उत्खनन का नेतृत्व किया।"
+    },
+    {
+      "id": "HIST-01-022",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What material was commonly used for Harappan seals?",
+      "question_hi": "हड़प्पाई मुहरें सामान्यतः किस पदार्थ से बनाई जाती थीं?",
+      "options": {
+        "A": {
+          "en": "Marble",
+          "hi": "संगमरमर"
+        },
+        "B": {
+          "en": "Granite",
+          "hi": "ग्रेनाइट"
+        },
+        "C": {
+          "en": "Steatite",
+          "hi": "सेलखड़ी"
+        },
+        "D": {
+          "en": "Iron",
+          "hi": "लोहा"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Many Harappan seals were made of steatite.",
+      "explanation_hi": "कई हड़प्पाई मुहरें सेलखड़ी से बनाई जाती थीं।"
+    },
+    {
+      "id": "HIST-01-023",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What material was commonly used for Harappan seals?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई मुहरें सामान्यतः किस पदार्थ से बनाई जाती थीं?",
+      "options": {
+        "A": {
+          "en": "Steatite",
+          "hi": "सेलखड़ी"
+        },
+        "B": {
+          "en": "Iron",
+          "hi": "लोहा"
+        },
+        "C": {
+          "en": "Granite",
+          "hi": "ग्रेनाइट"
+        },
+        "D": {
+          "en": "Marble",
+          "hi": "संगमरमर"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Many Harappan seals were made of steatite.",
+      "explanation_hi": "कई हड़प्पाई मुहरें सेलखड़ी से बनाई जाती थीं।"
+    },
+    {
+      "id": "HIST-01-024",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What material was commonly used for Harappan seals?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई मुहरें सामान्यतः किस पदार्थ से बनाई जाती थीं?",
+      "options": {
+        "A": {
+          "en": "Steatite",
+          "hi": "सेलखड़ी"
+        },
+        "B": {
+          "en": "Iron",
+          "hi": "लोहा"
+        },
+        "C": {
+          "en": "Marble",
+          "hi": "संगमरमर"
+        },
+        "D": {
+          "en": "Granite",
+          "hi": "ग्रेनाइट"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Many Harappan seals were made of steatite.",
+      "explanation_hi": "कई हड़प्पाई मुहरें सेलखड़ी से बनाई जाती थीं।"
+    },
+    {
+      "id": "HIST-01-025",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What is the status of the Harappan script?",
+      "question_hi": "हड़प्पाई लिपि की स्थिति क्या है?",
+      "options": {
+        "A": {
+          "en": "Fully deciphered",
+          "hi": "पूरी तरह पढ़ ली गई"
+        },
+        "B": {
+          "en": "Written in Devanagari",
+          "hi": "देवनागरी में लिखी"
+        },
+        "C": {
+          "en": "Undeciphered",
+          "hi": "अपठित / अभी तक पढ़ी नहीं जा सकी"
+        },
+        "D": {
+          "en": "Written in Roman",
+          "hi": "रोमन में लिखी"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "The Harappan script has not been conclusively deciphered.",
+      "explanation_hi": "हड़प्पाई लिपि को अभी तक निश्चित रूप से पढ़ा नहीं जा सका है।"
+    },
+    {
+      "id": "HIST-01-026",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What is the status of the Harappan script?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई लिपि की स्थिति क्या है?",
+      "options": {
+        "A": {
+          "en": "Written in Devanagari",
+          "hi": "देवनागरी में लिखी"
+        },
+        "B": {
+          "en": "Fully deciphered",
+          "hi": "पूरी तरह पढ़ ली गई"
+        },
+        "C": {
+          "en": "Undeciphered",
+          "hi": "अपठित / अभी तक पढ़ी नहीं जा सकी"
+        },
+        "D": {
+          "en": "Written in Roman",
+          "hi": "रोमन में लिखी"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "The Harappan script has not been conclusively deciphered.",
+      "explanation_hi": "हड़प्पाई लिपि को अभी तक निश्चित रूप से पढ़ा नहीं जा सका है।"
+    },
+    {
+      "id": "HIST-01-027",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What is the status of the Harappan script?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई लिपि की स्थिति क्या है?",
+      "options": {
+        "A": {
+          "en": "Written in Roman",
+          "hi": "रोमन में लिखी"
+        },
+        "B": {
+          "en": "Undeciphered",
+          "hi": "अपठित / अभी तक पढ़ी नहीं जा सकी"
+        },
+        "C": {
+          "en": "Fully deciphered",
+          "hi": "पूरी तरह पढ़ ली गई"
+        },
+        "D": {
+          "en": "Written in Devanagari",
+          "hi": "देवनागरी में लिखी"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "The Harappan script has not been conclusively deciphered.",
+      "explanation_hi": "हड़प्पाई लिपि को अभी तक निश्चित रूप से पढ़ा नहीं जा सका है।"
+    },
+    {
+      "id": "HIST-01-028",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which material was used for many Harappan cubical weights?",
+      "question_hi": "कई हड़प्पाई घनाकार बाट किस पदार्थ से बने थे?",
+      "options": {
+        "A": {
+          "en": "Wood",
+          "hi": "लकड़ी"
+        },
+        "B": {
+          "en": "Paper",
+          "hi": "कागज़"
+        },
+        "C": {
+          "en": "Chert",
+          "hi": "चर्ट"
+        },
+        "D": {
+          "en": "Copper wire",
+          "hi": "ताँबे का तार"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Many cubical weights were made of chert.",
+      "explanation_hi": "कई घनाकार बाट चर्ट से बनाए गए थे।"
+    },
+    {
+      "id": "HIST-01-029",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which material was used for many Harappan cubical weights?",
+      "question_hi": "सही उत्तर चुनें: कई हड़प्पाई घनाकार बाट किस पदार्थ से बने थे?",
+      "options": {
+        "A": {
+          "en": "Copper wire",
+          "hi": "ताँबे का तार"
+        },
+        "B": {
+          "en": "Wood",
+          "hi": "लकड़ी"
+        },
+        "C": {
+          "en": "Chert",
+          "hi": "चर्ट"
+        },
+        "D": {
+          "en": "Paper",
+          "hi": "कागज़"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Many cubical weights were made of chert.",
+      "explanation_hi": "कई घनाकार बाट चर्ट से बनाए गए थे।"
+    },
+    {
+      "id": "HIST-01-030",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which material was used for many Harappan cubical weights?",
+      "question_hi": "सही विकल्प पहचानें। कई हड़प्पाई घनाकार बाट किस पदार्थ से बने थे?",
+      "options": {
+        "A": {
+          "en": "Copper wire",
+          "hi": "ताँबे का तार"
+        },
+        "B": {
+          "en": "Wood",
+          "hi": "लकड़ी"
+        },
+        "C": {
+          "en": "Paper",
+          "hi": "कागज़"
+        },
+        "D": {
+          "en": "Chert",
+          "hi": "चर्ट"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Many cubical weights were made of chert.",
+      "explanation_hi": "कई घनाकार बाट चर्ट से बनाए गए थे।"
+    },
+    {
+      "id": "HIST-01-031",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which Harappan site is known for craft production and absence of a citadel?",
+      "question_hi": "कौन-सा हड़प्पाई स्थल शिल्प-उत्पादन और दुर्ग क्षेत्र के अभाव के लिए जाना जाता है?",
+      "options": {
+        "A": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "B": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "C": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "D": {
+          "en": "Chanhudaro",
+          "hi": "चन्हूदड़ो"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Chanhudaro is noted for craft activity and the absence of a citadel.",
+      "explanation_hi": "चन्हूदड़ो शिल्प गतिविधियों और दुर्ग क्षेत्र के अभाव के लिए जाना जाता है।"
+    },
+    {
+      "id": "HIST-01-032",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which Harappan site is known for craft production and absence of a citadel?",
+      "question_hi": "सही उत्तर चुनें: कौन-सा हड़प्पाई स्थल शिल्प-उत्पादन और दुर्ग क्षेत्र के अभाव के लिए जाना जाता है?",
+      "options": {
+        "A": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "B": {
+          "en": "Chanhudaro",
+          "hi": "चन्हूदड़ो"
+        },
+        "C": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "D": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Chanhudaro is noted for craft activity and the absence of a citadel.",
+      "explanation_hi": "चन्हूदड़ो शिल्प गतिविधियों और दुर्ग क्षेत्र के अभाव के लिए जाना जाता है।"
+    },
+    {
+      "id": "HIST-01-033",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which Harappan site is known for craft production and absence of a citadel?",
+      "question_hi": "सही विकल्प पहचानें। कौन-सा हड़प्पाई स्थल शिल्प-उत्पादन और दुर्ग क्षेत्र के अभाव के लिए जाना जाता है?",
+      "options": {
+        "A": {
+          "en": "Chanhudaro",
+          "hi": "चन्हूदड़ो"
+        },
+        "B": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "C": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "D": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Chanhudaro is noted for craft activity and the absence of a citadel.",
+      "explanation_hi": "चन्हूदड़ो शिल्प गतिविधियों और दुर्ग क्षेत्र के अभाव के लिए जाना जाता है।"
+    },
+    {
+      "id": "HIST-01-034",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which Harappan site is famous for reservoirs and water management?",
+      "question_hi": "कौन-सा हड़प्पाई स्थल जलाशयों और जल-प्रबंधन के लिए प्रसिद्ध है?",
+      "options": {
+        "A": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "B": {
+          "en": "Alamgirpur",
+          "hi": "आलमगीरपुर"
+        },
+        "C": {
+          "en": "Chanhudaro",
+          "hi": "चन्हूदड़ो"
+        },
+        "D": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Dholavira had an elaborate water-management system.",
+      "explanation_hi": "धोलावीरा में विकसित जल-प्रबंधन व्यवस्था थी।"
+    },
+    {
+      "id": "HIST-01-035",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which Harappan site is famous for reservoirs and water management?",
+      "question_hi": "सही उत्तर चुनें: कौन-सा हड़प्पाई स्थल जलाशयों और जल-प्रबंधन के लिए प्रसिद्ध है?",
+      "options": {
+        "A": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "B": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "C": {
+          "en": "Alamgirpur",
+          "hi": "आलमगीरपुर"
+        },
+        "D": {
+          "en": "Chanhudaro",
+          "hi": "चन्हूदड़ो"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Dholavira had an elaborate water-management system.",
+      "explanation_hi": "धोलावीरा में विकसित जल-प्रबंधन व्यवस्था थी।"
+    },
+    {
+      "id": "HIST-01-036",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which Harappan site is famous for reservoirs and water management?",
+      "question_hi": "सही विकल्प पहचानें। कौन-सा हड़प्पाई स्थल जलाशयों और जल-प्रबंधन के लिए प्रसिद्ध है?",
+      "options": {
+        "A": {
+          "en": "Chanhudaro",
+          "hi": "चन्हूदड़ो"
+        },
+        "B": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "C": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "D": {
+          "en": "Alamgirpur",
+          "hi": "आलमगीरपुर"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Dholavira had an elaborate water-management system.",
+      "explanation_hi": "धोलावीरा में विकसित जल-प्रबंधन व्यवस्था थी।"
+    },
+    {
+      "id": "HIST-01-037",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which crop is evidenced in Harappan agriculture?",
+      "question_hi": "हड़प्पाई कृषि में किस फसल का साक्ष्य मिलता है?",
+      "options": {
+        "A": {
+          "en": "Cotton",
+          "hi": "कपास"
+        },
+        "B": {
+          "en": "Coffee",
+          "hi": "कॉफी"
+        },
+        "C": {
+          "en": "Rubber",
+          "hi": "रबर"
+        },
+        "D": {
+          "en": "Tea",
+          "hi": "चाय"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Archaeological evidence indicates cotton cultivation in the Harappan region.",
+      "explanation_hi": "पुरातात्विक साक्ष्य हड़प्पाई क्षेत्र में कपास की खेती दर्शाते हैं।"
+    },
+    {
+      "id": "HIST-01-038",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which crop is evidenced in Harappan agriculture?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई कृषि में किस फसल का साक्ष्य मिलता है?",
+      "options": {
+        "A": {
+          "en": "Cotton",
+          "hi": "कपास"
+        },
+        "B": {
+          "en": "Coffee",
+          "hi": "कॉफी"
+        },
+        "C": {
+          "en": "Tea",
+          "hi": "चाय"
+        },
+        "D": {
+          "en": "Rubber",
+          "hi": "रबर"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Archaeological evidence indicates cotton cultivation in the Harappan region.",
+      "explanation_hi": "पुरातात्विक साक्ष्य हड़प्पाई क्षेत्र में कपास की खेती दर्शाते हैं।"
+    },
+    {
+      "id": "HIST-01-039",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which crop is evidenced in Harappan agriculture?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई कृषि में किस फसल का साक्ष्य मिलता है?",
+      "options": {
+        "A": {
+          "en": "Rubber",
+          "hi": "रबर"
+        },
+        "B": {
+          "en": "Coffee",
+          "hi": "कॉफी"
+        },
+        "C": {
+          "en": "Tea",
+          "hi": "चाय"
+        },
+        "D": {
+          "en": "Cotton",
+          "hi": "कपास"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Archaeological evidence indicates cotton cultivation in the Harappan region.",
+      "explanation_hi": "पुरातात्विक साक्ष्य हड़प्पाई क्षेत्र में कपास की खेती दर्शाते हैं।"
+    },
+    {
+      "id": "HIST-01-040",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What name in Mesopotamian records is often linked with the Indus region?",
+      "question_hi": "मेसोपोटामिया के अभिलेखों में सिंधु क्षेत्र से जुड़ा नाम क्या है?",
+      "options": {
+        "A": {
+          "en": "Kalinga",
+          "hi": "कलिंग"
+        },
+        "B": {
+          "en": "Meluhha",
+          "hi": "मेलुह्हा"
+        },
+        "C": {
+          "en": "Magadha",
+          "hi": "मगध"
+        },
+        "D": {
+          "en": "Avanti",
+          "hi": "अवंति"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Many historians associate Meluhha in Mesopotamian texts with the Indus region.",
+      "explanation_hi": "कई इतिहासकार मेसोपोटामिया के मेलुह्हा को सिंधु क्षेत्र से जोड़ते हैं।"
+    },
+    {
+      "id": "HIST-01-041",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What name in Mesopotamian records is often linked with the Indus region?",
+      "question_hi": "सही उत्तर चुनें: मेसोपोटामिया के अभिलेखों में सिंधु क्षेत्र से जुड़ा नाम क्या है?",
+      "options": {
+        "A": {
+          "en": "Magadha",
+          "hi": "मगध"
+        },
+        "B": {
+          "en": "Avanti",
+          "hi": "अवंति"
+        },
+        "C": {
+          "en": "Meluhha",
+          "hi": "मेलुह्हा"
+        },
+        "D": {
+          "en": "Kalinga",
+          "hi": "कलिंग"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Many historians associate Meluhha in Mesopotamian texts with the Indus region.",
+      "explanation_hi": "कई इतिहासकार मेसोपोटामिया के मेलुह्हा को सिंधु क्षेत्र से जोड़ते हैं।"
+    },
+    {
+      "id": "HIST-01-042",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What name in Mesopotamian records is often linked with the Indus region?",
+      "question_hi": "सही विकल्प पहचानें। मेसोपोटामिया के अभिलेखों में सिंधु क्षेत्र से जुड़ा नाम क्या है?",
+      "options": {
+        "A": {
+          "en": "Kalinga",
+          "hi": "कलिंग"
+        },
+        "B": {
+          "en": "Magadha",
+          "hi": "मगध"
+        },
+        "C": {
+          "en": "Meluhha",
+          "hi": "मेलुह्हा"
+        },
+        "D": {
+          "en": "Avanti",
+          "hi": "अवंति"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Many historians associate Meluhha in Mesopotamian texts with the Indus region.",
+      "explanation_hi": "कई इतिहासकार मेसोपोटामिया के मेलुह्हा को सिंधु क्षेत्र से जोड़ते हैं।"
+    },
+    {
+      "id": "HIST-01-043",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which feature was common in Harappan urban settlements?",
+      "question_hi": "हड़प्पाई नगरों की सामान्य विशेषता क्या थी?",
+      "options": {
+        "A": {
+          "en": "Stone temples",
+          "hi": "पत्थर के मंदिर"
+        },
+        "B": {
+          "en": "Planned streets and drainage",
+          "hi": "नियोजित सड़कें और जल-निकासी"
+        },
+        "C": {
+          "en": "Railway lines",
+          "hi": "रेलवे लाइनें"
+        },
+        "D": {
+          "en": "Concrete flyovers",
+          "hi": "कंक्रीट फ्लाईओवर"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Many settlements had planned streets and drainage systems.",
+      "explanation_hi": "कई बस्तियों में नियोजित सड़कें और जल-निकासी प्रणालियाँ थीं।"
+    },
+    {
+      "id": "HIST-01-044",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which feature was common in Harappan urban settlements?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई नगरों की सामान्य विशेषता क्या थी?",
+      "options": {
+        "A": {
+          "en": "Stone temples",
+          "hi": "पत्थर के मंदिर"
+        },
+        "B": {
+          "en": "Concrete flyovers",
+          "hi": "कंक्रीट फ्लाईओवर"
+        },
+        "C": {
+          "en": "Planned streets and drainage",
+          "hi": "नियोजित सड़कें और जल-निकासी"
+        },
+        "D": {
+          "en": "Railway lines",
+          "hi": "रेलवे लाइनें"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Many settlements had planned streets and drainage systems.",
+      "explanation_hi": "कई बस्तियों में नियोजित सड़कें और जल-निकासी प्रणालियाँ थीं।"
+    },
+    {
+      "id": "HIST-01-045",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which feature was common in Harappan urban settlements?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई नगरों की सामान्य विशेषता क्या थी?",
+      "options": {
+        "A": {
+          "en": "Stone temples",
+          "hi": "पत्थर के मंदिर"
+        },
+        "B": {
+          "en": "Concrete flyovers",
+          "hi": "कंक्रीट फ्लाईओवर"
+        },
+        "C": {
+          "en": "Railway lines",
+          "hi": "रेलवे लाइनें"
+        },
+        "D": {
+          "en": "Planned streets and drainage",
+          "hi": "नियोजित सड़कें और जल-निकासी"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Many settlements had planned streets and drainage systems.",
+      "explanation_hi": "कई बस्तियों में नियोजित सड़कें और जल-निकासी प्रणालियाँ थीं।"
+    },
+    {
+      "id": "HIST-01-046",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What was a common material for Harappan bricks?",
+      "question_hi": "हड़प्पाई ईंटों की सामान्य सामग्री क्या थी?",
+      "options": {
+        "A": {
+          "en": "Marble",
+          "hi": "संगमरमर"
+        },
+        "B": {
+          "en": "Granite",
+          "hi": "ग्रेनाइट"
+        },
+        "C": {
+          "en": "Plastic",
+          "hi": "प्लास्टिक"
+        },
+        "D": {
+          "en": "Baked clay",
+          "hi": "पकी हुई मिट्टी"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Baked bricks were widely used in important structures.",
+      "explanation_hi": "महत्वपूर्ण निर्माणों में पकी हुई ईंटों का व्यापक उपयोग होता था।"
+    },
+    {
+      "id": "HIST-01-047",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What was a common material for Harappan bricks?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई ईंटों की सामान्य सामग्री क्या थी?",
+      "options": {
+        "A": {
+          "en": "Marble",
+          "hi": "संगमरमर"
+        },
+        "B": {
+          "en": "Granite",
+          "hi": "ग्रेनाइट"
+        },
+        "C": {
+          "en": "Baked clay",
+          "hi": "पकी हुई मिट्टी"
+        },
+        "D": {
+          "en": "Plastic",
+          "hi": "प्लास्टिक"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Baked bricks were widely used in important structures.",
+      "explanation_hi": "महत्वपूर्ण निर्माणों में पकी हुई ईंटों का व्यापक उपयोग होता था।"
+    },
+    {
+      "id": "HIST-01-048",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What was a common material for Harappan bricks?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई ईंटों की सामान्य सामग्री क्या थी?",
+      "options": {
+        "A": {
+          "en": "Marble",
+          "hi": "संगमरमर"
+        },
+        "B": {
+          "en": "Baked clay",
+          "hi": "पकी हुई मिट्टी"
+        },
+        "C": {
+          "en": "Granite",
+          "hi": "ग्रेनाइट"
+        },
+        "D": {
+          "en": "Plastic",
+          "hi": "प्लास्टिक"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Baked bricks were widely used in important structures.",
+      "explanation_hi": "महत्वपूर्ण निर्माणों में पकी हुई ईंटों का व्यापक उपयोग होता था।"
+    },
+    {
+      "id": "HIST-01-049",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which motif is frequently seen on Harappan seals?",
+      "question_hi": "हड़प्पाई मुहरों पर कौन-सी आकृति अक्सर दिखाई देती है?",
+      "options": {
+        "A": {
+          "en": "Unicorn-like animal",
+          "hi": "एक सींग वाला काल्पनिक पशु"
+        },
+        "B": {
+          "en": "Penguin",
+          "hi": "पेंगुइन"
+        },
+        "C": {
+          "en": "Giraffe",
+          "hi": "जिराफ"
+        },
+        "D": {
+          "en": "Kangaroo",
+          "hi": "कंगारू"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "A one-horned, unicorn-like figure is a common seal motif.",
+      "explanation_hi": "एक सींग वाले काल्पनिक पशु की आकृति मुहरों पर सामान्य है।"
+    },
+    {
+      "id": "HIST-01-050",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which motif is frequently seen on Harappan seals?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई मुहरों पर कौन-सी आकृति अक्सर दिखाई देती है?",
+      "options": {
+        "A": {
+          "en": "Kangaroo",
+          "hi": "कंगारू"
+        },
+        "B": {
+          "en": "Giraffe",
+          "hi": "जिराफ"
+        },
+        "C": {
+          "en": "Penguin",
+          "hi": "पेंगुइन"
+        },
+        "D": {
+          "en": "Unicorn-like animal",
+          "hi": "एक सींग वाला काल्पनिक पशु"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "A one-horned, unicorn-like figure is a common seal motif.",
+      "explanation_hi": "एक सींग वाले काल्पनिक पशु की आकृति मुहरों पर सामान्य है।"
+    },
+    {
+      "id": "HIST-01-051",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which motif is frequently seen on Harappan seals?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई मुहरों पर कौन-सी आकृति अक्सर दिखाई देती है?",
+      "options": {
+        "A": {
+          "en": "Unicorn-like animal",
+          "hi": "एक सींग वाला काल्पनिक पशु"
+        },
+        "B": {
+          "en": "Kangaroo",
+          "hi": "कंगारू"
+        },
+        "C": {
+          "en": "Giraffe",
+          "hi": "जिराफ"
+        },
+        "D": {
+          "en": "Penguin",
+          "hi": "पेंगुइन"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "A one-horned, unicorn-like figure is a common seal motif.",
+      "explanation_hi": "एक सींग वाले काल्पनिक पशु की आकृति मुहरों पर सामान्य है।"
+    },
+    {
+      "id": "HIST-01-052",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Dholavira is in which present-day Indian state?",
+      "question_hi": "धोलावीरा वर्तमान भारत के किस राज्य में है?",
+      "options": {
+        "A": {
+          "en": "Punjab",
+          "hi": "पंजाब"
+        },
+        "B": {
+          "en": "Gujarat",
+          "hi": "गुजरात"
+        },
+        "C": {
+          "en": "Haryana",
+          "hi": "हरियाणा"
+        },
+        "D": {
+          "en": "Rajasthan",
+          "hi": "राजस्थान"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Dholavira is in the Kutch region of Gujarat.",
+      "explanation_hi": "धोलावीरा गुजरात के कच्छ क्षेत्र में है।"
+    },
+    {
+      "id": "HIST-01-053",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Dholavira is in which present-day Indian state?",
+      "question_hi": "सही उत्तर चुनें: धोलावीरा वर्तमान भारत के किस राज्य में है?",
+      "options": {
+        "A": {
+          "en": "Gujarat",
+          "hi": "गुजरात"
+        },
+        "B": {
+          "en": "Rajasthan",
+          "hi": "राजस्थान"
+        },
+        "C": {
+          "en": "Haryana",
+          "hi": "हरियाणा"
+        },
+        "D": {
+          "en": "Punjab",
+          "hi": "पंजाब"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Dholavira is in the Kutch region of Gujarat.",
+      "explanation_hi": "धोलावीरा गुजरात के कच्छ क्षेत्र में है।"
+    },
+    {
+      "id": "HIST-01-054",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Dholavira is in which present-day Indian state?",
+      "question_hi": "सही विकल्प पहचानें। धोलावीरा वर्तमान भारत के किस राज्य में है?",
+      "options": {
+        "A": {
+          "en": "Rajasthan",
+          "hi": "राजस्थान"
+        },
+        "B": {
+          "en": "Haryana",
+          "hi": "हरियाणा"
+        },
+        "C": {
+          "en": "Gujarat",
+          "hi": "गुजरात"
+        },
+        "D": {
+          "en": "Punjab",
+          "hi": "पंजाब"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Dholavira is in the Kutch region of Gujarat.",
+      "explanation_hi": "धोलावीरा गुजरात के कच्छ क्षेत्र में है।"
+    },
+    {
+      "id": "HIST-01-055",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which city was a major Harappan centre in Sindh?",
+      "question_hi": "सिंध क्षेत्र का प्रमुख हड़प्पाई नगर कौन-सा था?",
+      "options": {
+        "A": {
+          "en": "Rakhigarhi",
+          "hi": "राखीगढ़ी"
+        },
+        "B": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "C": {
+          "en": "Banawali",
+          "hi": "बनावली"
+        },
+        "D": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Mohenjo-daro was a major city in Sindh.",
+      "explanation_hi": "मोहनजोदड़ो सिंध का एक प्रमुख नगर था।"
+    },
+    {
+      "id": "HIST-01-056",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which city was a major Harappan centre in Sindh?",
+      "question_hi": "सही उत्तर चुनें: सिंध क्षेत्र का प्रमुख हड़प्पाई नगर कौन-सा था?",
+      "options": {
+        "A": {
+          "en": "Banawali",
+          "hi": "बनावली"
+        },
+        "B": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "C": {
+          "en": "Rakhigarhi",
+          "hi": "राखीगढ़ी"
+        },
+        "D": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Mohenjo-daro was a major city in Sindh.",
+      "explanation_hi": "मोहनजोदड़ो सिंध का एक प्रमुख नगर था।"
+    },
+    {
+      "id": "HIST-01-057",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which city was a major Harappan centre in Sindh?",
+      "question_hi": "सही विकल्प पहचानें। सिंध क्षेत्र का प्रमुख हड़प्पाई नगर कौन-सा था?",
+      "options": {
+        "A": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "B": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "C": {
+          "en": "Rakhigarhi",
+          "hi": "राखीगढ़ी"
+        },
+        "D": {
+          "en": "Banawali",
+          "hi": "बनावली"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Mohenjo-daro was a major city in Sindh.",
+      "explanation_hi": "मोहनजोदड़ो सिंध का एक प्रमुख नगर था।"
+    },
+    {
+      "id": "HIST-01-058",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What does standardised weights suggest?",
+      "question_hi": "मानकीकृत बाट किस बात का संकेत देते हैं?",
+      "options": {
+        "A": {
+          "en": "Paper currency",
+          "hi": "कागज़ी मुद्रा"
+        },
+        "B": {
+          "en": "A regulated system of measurement",
+          "hi": "नियंत्रित माप-प्रणाली"
+        },
+        "C": {
+          "en": "Rail transport",
+          "hi": "रेल परिवहन"
+        },
+        "D": {
+          "en": "Electricity",
+          "hi": "बिजली"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Standardised weights suggest common measures used in exchange and trade.",
+      "explanation_hi": "मानकीकृत बाट विनिमय और व्यापार में समान मापों का संकेत देते हैं।"
+    },
+    {
+      "id": "HIST-01-059",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What does standardised weights suggest?",
+      "question_hi": "सही उत्तर चुनें: मानकीकृत बाट किस बात का संकेत देते हैं?",
+      "options": {
+        "A": {
+          "en": "Paper currency",
+          "hi": "कागज़ी मुद्रा"
+        },
+        "B": {
+          "en": "A regulated system of measurement",
+          "hi": "नियंत्रित माप-प्रणाली"
+        },
+        "C": {
+          "en": "Electricity",
+          "hi": "बिजली"
+        },
+        "D": {
+          "en": "Rail transport",
+          "hi": "रेल परिवहन"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Standardised weights suggest common measures used in exchange and trade.",
+      "explanation_hi": "मानकीकृत बाट विनिमय और व्यापार में समान मापों का संकेत देते हैं।"
+    },
+    {
+      "id": "HIST-01-060",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What does standardised weights suggest?",
+      "question_hi": "सही विकल्प पहचानें। मानकीकृत बाट किस बात का संकेत देते हैं?",
+      "options": {
+        "A": {
+          "en": "A regulated system of measurement",
+          "hi": "नियंत्रित माप-प्रणाली"
+        },
+        "B": {
+          "en": "Paper currency",
+          "hi": "कागज़ी मुद्रा"
+        },
+        "C": {
+          "en": "Electricity",
+          "hi": "बिजली"
+        },
+        "D": {
+          "en": "Rail transport",
+          "hi": "रेल परिवहन"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Standardised weights suggest common measures used in exchange and trade.",
+      "explanation_hi": "मानकीकृत बाट विनिमय और व्यापार में समान मापों का संकेत देते हैं।"
+    },
+    {
+      "id": "HIST-01-061",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What was faience?",
+      "question_hi": "फैयेंस क्या था?",
+      "options": {
+        "A": {
+          "en": "A type of iron",
+          "hi": "एक प्रकार का लोहा"
+        },
+        "B": {
+          "en": "A wooden tool",
+          "hi": "लकड़ी का औज़ार"
+        },
+        "C": {
+          "en": "A brick kiln",
+          "hi": "ईंट का भट्ठा"
+        },
+        "D": {
+          "en": "A glazed artificial material",
+          "hi": "चमकदार कृत्रिम सामग्री"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Faience was a glazed material made using ground quartz and other ingredients.",
+      "explanation_hi": "फैयेंस पिसे क्वार्ट्ज़ और अन्य पदार्थों से बनी चमकदार सामग्री थी।"
+    },
+    {
+      "id": "HIST-01-062",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What was faience?",
+      "question_hi": "सही उत्तर चुनें: फैयेंस क्या था?",
+      "options": {
+        "A": {
+          "en": "A type of iron",
+          "hi": "एक प्रकार का लोहा"
+        },
+        "B": {
+          "en": "A wooden tool",
+          "hi": "लकड़ी का औज़ार"
+        },
+        "C": {
+          "en": "A brick kiln",
+          "hi": "ईंट का भट्ठा"
+        },
+        "D": {
+          "en": "A glazed artificial material",
+          "hi": "चमकदार कृत्रिम सामग्री"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Faience was a glazed material made using ground quartz and other ingredients.",
+      "explanation_hi": "फैयेंस पिसे क्वार्ट्ज़ और अन्य पदार्थों से बनी चमकदार सामग्री थी।"
+    },
+    {
+      "id": "HIST-01-063",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What was faience?",
+      "question_hi": "सही विकल्प पहचानें। फैयेंस क्या था?",
+      "options": {
+        "A": {
+          "en": "A glazed artificial material",
+          "hi": "चमकदार कृत्रिम सामग्री"
+        },
+        "B": {
+          "en": "A type of iron",
+          "hi": "एक प्रकार का लोहा"
+        },
+        "C": {
+          "en": "A brick kiln",
+          "hi": "ईंट का भट्ठा"
+        },
+        "D": {
+          "en": "A wooden tool",
+          "hi": "लकड़ी का औज़ार"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Faience was a glazed material made using ground quartz and other ingredients.",
+      "explanation_hi": "फैयेंस पिसे क्वार्ट्ज़ और अन्य पदार्थों से बनी चमकदार सामग्री थी।"
+    },
+    {
+      "id": "HIST-01-064",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which Harappan site is in Haryana?",
+      "question_hi": "कौन-सा हड़प्पाई स्थल हरियाणा में है?",
+      "options": {
+        "A": {
+          "en": "Rakhigarhi",
+          "hi": "राखीगढ़ी"
+        },
+        "B": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "C": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "D": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Rakhigarhi is an important Harappan site in Haryana.",
+      "explanation_hi": "राखीगढ़ी हरियाणा का महत्वपूर्ण हड़प्पाई स्थल है।"
+    },
+    {
+      "id": "HIST-01-065",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which Harappan site is in Haryana?",
+      "question_hi": "सही उत्तर चुनें: कौन-सा हड़प्पाई स्थल हरियाणा में है?",
+      "options": {
+        "A": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "B": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "C": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "D": {
+          "en": "Rakhigarhi",
+          "hi": "राखीगढ़ी"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Rakhigarhi is an important Harappan site in Haryana.",
+      "explanation_hi": "राखीगढ़ी हरियाणा का महत्वपूर्ण हड़प्पाई स्थल है।"
+    },
+    {
+      "id": "HIST-01-066",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which Harappan site is in Haryana?",
+      "question_hi": "सही विकल्प पहचानें। कौन-सा हड़प्पाई स्थल हरियाणा में है?",
+      "options": {
+        "A": {
+          "en": "Rakhigarhi",
+          "hi": "राखीगढ़ी"
+        },
+        "B": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "C": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "D": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Rakhigarhi is an important Harappan site in Haryana.",
+      "explanation_hi": "राखीगढ़ी हरियाणा का महत्वपूर्ण हड़प्पाई स्थल है।"
+    },
+    {
+      "id": "HIST-01-067",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which site is associated with a ploughed field?",
+      "question_hi": "कौन-सा स्थल जुते हुए खेत के साक्ष्य से जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "B": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "C": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "D": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "A ploughed field has been identified at Kalibangan.",
+      "explanation_hi": "कालीबंगा में जुते हुए खेत का साक्ष्य मिला है।"
+    },
+    {
+      "id": "HIST-01-068",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which site is associated with a ploughed field?",
+      "question_hi": "सही उत्तर चुनें: कौन-सा स्थल जुते हुए खेत के साक्ष्य से जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "B": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "C": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "D": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "A ploughed field has been identified at Kalibangan.",
+      "explanation_hi": "कालीबंगा में जुते हुए खेत का साक्ष्य मिला है।"
+    },
+    {
+      "id": "HIST-01-069",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which site is associated with a ploughed field?",
+      "question_hi": "सही विकल्प पहचानें। कौन-सा स्थल जुते हुए खेत के साक्ष्य से जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "B": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "C": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "D": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "A ploughed field has been identified at Kalibangan.",
+      "explanation_hi": "कालीबंगा में जुते हुए खेत का साक्ष्य मिला है।"
+    },
+    {
+      "id": "HIST-01-070",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which animal was not commonly represented on Harappan seals?",
+      "question_hi": "हड़प्पाई मुहरों पर निम्न में से किस पशु का चित्र सामान्य नहीं था?",
+      "options": {
+        "A": {
+          "en": "Elephant",
+          "hi": "हाथी"
+        },
+        "B": {
+          "en": "Horse",
+          "hi": "घोड़ा"
+        },
+        "C": {
+          "en": "Bull",
+          "hi": "बैल"
+        },
+        "D": {
+          "en": "Rhinoceros",
+          "hi": "गैंडा"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Common seal motifs include bulls, elephants and rhinoceroses; horse depictions are not common.",
+      "explanation_hi": "मुहरों पर बैल, हाथी और गैंडे सामान्य हैं; घोड़े के चित्र सामान्य नहीं हैं।"
+    },
+    {
+      "id": "HIST-01-071",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which animal was not commonly represented on Harappan seals?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई मुहरों पर निम्न में से किस पशु का चित्र सामान्य नहीं था?",
+      "options": {
+        "A": {
+          "en": "Elephant",
+          "hi": "हाथी"
+        },
+        "B": {
+          "en": "Horse",
+          "hi": "घोड़ा"
+        },
+        "C": {
+          "en": "Rhinoceros",
+          "hi": "गैंडा"
+        },
+        "D": {
+          "en": "Bull",
+          "hi": "बैल"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Common seal motifs include bulls, elephants and rhinoceroses; horse depictions are not common.",
+      "explanation_hi": "मुहरों पर बैल, हाथी और गैंडे सामान्य हैं; घोड़े के चित्र सामान्य नहीं हैं।"
+    },
+    {
+      "id": "HIST-01-072",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which animal was not commonly represented on Harappan seals?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई मुहरों पर निम्न में से किस पशु का चित्र सामान्य नहीं था?",
+      "options": {
+        "A": {
+          "en": "Rhinoceros",
+          "hi": "गैंडा"
+        },
+        "B": {
+          "en": "Elephant",
+          "hi": "हाथी"
+        },
+        "C": {
+          "en": "Bull",
+          "hi": "बैल"
+        },
+        "D": {
+          "en": "Horse",
+          "hi": "घोड़ा"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Common seal motifs include bulls, elephants and rhinoceroses; horse depictions are not common.",
+      "explanation_hi": "मुहरों पर बैल, हाथी और गैंडे सामान्य हैं; घोड़े के चित्र सामान्य नहीं हैं।"
+    },
+    {
+      "id": "HIST-01-073",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What was the main purpose of the Great Bath likely associated with?",
+      "question_hi": "विशाल स्नानागार का संभावित उपयोग किससे जुड़ा था?",
+      "options": {
+        "A": {
+          "en": "Animal stabling",
+          "hi": "पशुशाला"
+        },
+        "B": {
+          "en": "Metal smelting",
+          "hi": "धातु गलाना"
+        },
+        "C": {
+          "en": "Grain storage",
+          "hi": "अनाज भंडारण"
+        },
+        "D": {
+          "en": "Ritual bathing",
+          "hi": "अनुष्ठानिक स्नान"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Its special construction suggests a possible ritual or communal bathing role.",
+      "explanation_hi": "इसकी विशेष बनावट संभावित अनुष्ठानिक या सामुदायिक स्नान उपयोग का संकेत देती है।"
+    },
+    {
+      "id": "HIST-01-074",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What was the main purpose of the Great Bath likely associated with?",
+      "question_hi": "सही उत्तर चुनें: विशाल स्नानागार का संभावित उपयोग किससे जुड़ा था?",
+      "options": {
+        "A": {
+          "en": "Ritual bathing",
+          "hi": "अनुष्ठानिक स्नान"
+        },
+        "B": {
+          "en": "Metal smelting",
+          "hi": "धातु गलाना"
+        },
+        "C": {
+          "en": "Animal stabling",
+          "hi": "पशुशाला"
+        },
+        "D": {
+          "en": "Grain storage",
+          "hi": "अनाज भंडारण"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Its special construction suggests a possible ritual or communal bathing role.",
+      "explanation_hi": "इसकी विशेष बनावट संभावित अनुष्ठानिक या सामुदायिक स्नान उपयोग का संकेत देती है।"
+    },
+    {
+      "id": "HIST-01-075",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What was the main purpose of the Great Bath likely associated with?",
+      "question_hi": "सही विकल्प पहचानें। विशाल स्नानागार का संभावित उपयोग किससे जुड़ा था?",
+      "options": {
+        "A": {
+          "en": "Metal smelting",
+          "hi": "धातु गलाना"
+        },
+        "B": {
+          "en": "Ritual bathing",
+          "hi": "अनुष्ठानिक स्नान"
+        },
+        "C": {
+          "en": "Grain storage",
+          "hi": "अनाज भंडारण"
+        },
+        "D": {
+          "en": "Animal stabling",
+          "hi": "पशुशाला"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Its special construction suggests a possible ritual or communal bathing role.",
+      "explanation_hi": "इसकी विशेष बनावट संभावित अनुष्ठानिक या सामुदायिक स्नान उपयोग का संकेत देती है।"
+    },
+    {
+      "id": "HIST-01-076",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What type of script signs are found on Harappan seals?",
+      "question_hi": "हड़प्पाई मुहरों पर किस प्रकार के लिपि-चिह्न मिलते हैं?",
+      "options": {
+        "A": {
+          "en": "Short inscriptions",
+          "hi": "संक्षिप्त अभिलेख"
+        },
+        "B": {
+          "en": "Long printed books",
+          "hi": "लंबी मुद्रित पुस्तकें"
+        },
+        "C": {
+          "en": "Alphabetic newspapers",
+          "hi": "वर्णमाला वाले समाचारपत्र"
+        },
+        "D": {
+          "en": "Paper scrolls",
+          "hi": "कागज़ी पांडुलिपियाँ"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Most Harappan inscriptions are short.",
+      "explanation_hi": "अधिकांश हड़प्पाई अभिलेख छोटे हैं।"
+    },
+    {
+      "id": "HIST-01-077",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What type of script signs are found on Harappan seals?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई मुहरों पर किस प्रकार के लिपि-चिह्न मिलते हैं?",
+      "options": {
+        "A": {
+          "en": "Long printed books",
+          "hi": "लंबी मुद्रित पुस्तकें"
+        },
+        "B": {
+          "en": "Alphabetic newspapers",
+          "hi": "वर्णमाला वाले समाचारपत्र"
+        },
+        "C": {
+          "en": "Paper scrolls",
+          "hi": "कागज़ी पांडुलिपियाँ"
+        },
+        "D": {
+          "en": "Short inscriptions",
+          "hi": "संक्षिप्त अभिलेख"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Most Harappan inscriptions are short.",
+      "explanation_hi": "अधिकांश हड़प्पाई अभिलेख छोटे हैं।"
+    },
+    {
+      "id": "HIST-01-078",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What type of script signs are found on Harappan seals?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई मुहरों पर किस प्रकार के लिपि-चिह्न मिलते हैं?",
+      "options": {
+        "A": {
+          "en": "Short inscriptions",
+          "hi": "संक्षिप्त अभिलेख"
+        },
+        "B": {
+          "en": "Alphabetic newspapers",
+          "hi": "वर्णमाला वाले समाचारपत्र"
+        },
+        "C": {
+          "en": "Paper scrolls",
+          "hi": "कागज़ी पांडुलिपियाँ"
+        },
+        "D": {
+          "en": "Long printed books",
+          "hi": "लंबी मुद्रित पुस्तकें"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Most Harappan inscriptions are short.",
+      "explanation_hi": "अधिकांश हड़प्पाई अभिलेख छोटे हैं।"
+    },
+    {
+      "id": "HIST-01-079",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which metal was known to Harappans?",
+      "question_hi": "हड़प्पावासी किस धातु से परिचित थे?",
+      "options": {
+        "A": {
+          "en": "Chromium steel",
+          "hi": "क्रोमियम स्टील"
+        },
+        "B": {
+          "en": "Stainless steel",
+          "hi": "स्टेनलेस स्टील"
+        },
+        "C": {
+          "en": "Aluminium",
+          "hi": "एल्युमिनियम"
+        },
+        "D": {
+          "en": "Copper",
+          "hi": "ताँबा"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Copper and bronze were used for tools and objects.",
+      "explanation_hi": "औज़ारों और वस्तुओं में ताँबे तथा कांसे का उपयोग होता था।"
+    },
+    {
+      "id": "HIST-01-080",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which metal was known to Harappans?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पावासी किस धातु से परिचित थे?",
+      "options": {
+        "A": {
+          "en": "Chromium steel",
+          "hi": "क्रोमियम स्टील"
+        },
+        "B": {
+          "en": "Aluminium",
+          "hi": "एल्युमिनियम"
+        },
+        "C": {
+          "en": "Stainless steel",
+          "hi": "स्टेनलेस स्टील"
+        },
+        "D": {
+          "en": "Copper",
+          "hi": "ताँबा"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Copper and bronze were used for tools and objects.",
+      "explanation_hi": "औज़ारों और वस्तुओं में ताँबे तथा कांसे का उपयोग होता था।"
+    },
+    {
+      "id": "HIST-01-081",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which metal was known to Harappans?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पावासी किस धातु से परिचित थे?",
+      "options": {
+        "A": {
+          "en": "Aluminium",
+          "hi": "एल्युमिनियम"
+        },
+        "B": {
+          "en": "Copper",
+          "hi": "ताँबा"
+        },
+        "C": {
+          "en": "Chromium steel",
+          "hi": "क्रोमियम स्टील"
+        },
+        "D": {
+          "en": "Stainless steel",
+          "hi": "स्टेनलेस स्टील"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Copper and bronze were used for tools and objects.",
+      "explanation_hi": "औज़ारों और वस्तुओं में ताँबे तथा कांसे का उपयोग होता था।"
+    },
+    {
+      "id": "HIST-01-082",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Bronze is mainly an alloy of which metals?",
+      "question_hi": "कांसा मुख्यतः किन धातुओं की मिश्रधातु है?",
+      "options": {
+        "A": {
+          "en": "Iron and zinc",
+          "hi": "लोहा और जस्ता"
+        },
+        "B": {
+          "en": "Gold and silver",
+          "hi": "सोना और चाँदी"
+        },
+        "C": {
+          "en": "Lead and aluminium",
+          "hi": "सीसा और एल्युमिनियम"
+        },
+        "D": {
+          "en": "Copper and tin",
+          "hi": "ताँबा और टिन"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Bronze is mainly made by combining copper and tin.",
+      "explanation_hi": "कांसा मुख्यतः ताँबे और टिन को मिलाकर बनाया जाता है।"
+    },
+    {
+      "id": "HIST-01-083",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Bronze is mainly an alloy of which metals?",
+      "question_hi": "सही उत्तर चुनें: कांसा मुख्यतः किन धातुओं की मिश्रधातु है?",
+      "options": {
+        "A": {
+          "en": "Gold and silver",
+          "hi": "सोना और चाँदी"
+        },
+        "B": {
+          "en": "Iron and zinc",
+          "hi": "लोहा और जस्ता"
+        },
+        "C": {
+          "en": "Lead and aluminium",
+          "hi": "सीसा और एल्युमिनियम"
+        },
+        "D": {
+          "en": "Copper and tin",
+          "hi": "ताँबा और टिन"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Bronze is mainly made by combining copper and tin.",
+      "explanation_hi": "कांसा मुख्यतः ताँबे और टिन को मिलाकर बनाया जाता है।"
+    },
+    {
+      "id": "HIST-01-084",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Bronze is mainly an alloy of which metals?",
+      "question_hi": "सही विकल्प पहचानें। कांसा मुख्यतः किन धातुओं की मिश्रधातु है?",
+      "options": {
+        "A": {
+          "en": "Gold and silver",
+          "hi": "सोना और चाँदी"
+        },
+        "B": {
+          "en": "Lead and aluminium",
+          "hi": "सीसा और एल्युमिनियम"
+        },
+        "C": {
+          "en": "Iron and zinc",
+          "hi": "लोहा और जस्ता"
+        },
+        "D": {
+          "en": "Copper and tin",
+          "hi": "ताँबा और टिन"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Bronze is mainly made by combining copper and tin.",
+      "explanation_hi": "कांसा मुख्यतः ताँबे और टिन को मिलाकर बनाया जाता है।"
+    },
+    {
+      "id": "HIST-01-085",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What evidence suggests long-distance trade by Harappans?",
+      "question_hi": "कौन-सा साक्ष्य हड़प्पावासियों के दूरस्थ व्यापार का संकेत देता है?",
+      "options": {
+        "A": {
+          "en": "Printed maps",
+          "hi": "मुद्रित नक्शे"
+        },
+        "B": {
+          "en": "Seals and materials from distant regions",
+          "hi": "दूरस्थ क्षेत्रों की मुहरें और सामग्री"
+        },
+        "C": {
+          "en": "Coins with Ashoka's edicts",
+          "hi": "अशोक के आदेश वाले सिक्के"
+        },
+        "D": {
+          "en": "Steam engines",
+          "hi": "भाप इंजन"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Artefacts and raw materials indicate exchange with distant regions.",
+      "explanation_hi": "कलाकृतियाँ और कच्चा माल दूरस्थ क्षेत्रों से विनिमय का संकेत देते हैं।"
+    },
+    {
+      "id": "HIST-01-086",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What evidence suggests long-distance trade by Harappans?",
+      "question_hi": "सही उत्तर चुनें: कौन-सा साक्ष्य हड़प्पावासियों के दूरस्थ व्यापार का संकेत देता है?",
+      "options": {
+        "A": {
+          "en": "Seals and materials from distant regions",
+          "hi": "दूरस्थ क्षेत्रों की मुहरें और सामग्री"
+        },
+        "B": {
+          "en": "Steam engines",
+          "hi": "भाप इंजन"
+        },
+        "C": {
+          "en": "Coins with Ashoka's edicts",
+          "hi": "अशोक के आदेश वाले सिक्के"
+        },
+        "D": {
+          "en": "Printed maps",
+          "hi": "मुद्रित नक्शे"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Artefacts and raw materials indicate exchange with distant regions.",
+      "explanation_hi": "कलाकृतियाँ और कच्चा माल दूरस्थ क्षेत्रों से विनिमय का संकेत देते हैं।"
+    },
+    {
+      "id": "HIST-01-087",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What evidence suggests long-distance trade by Harappans?",
+      "question_hi": "सही विकल्प पहचानें। कौन-सा साक्ष्य हड़प्पावासियों के दूरस्थ व्यापार का संकेत देता है?",
+      "options": {
+        "A": {
+          "en": "Coins with Ashoka's edicts",
+          "hi": "अशोक के आदेश वाले सिक्के"
+        },
+        "B": {
+          "en": "Seals and materials from distant regions",
+          "hi": "दूरस्थ क्षेत्रों की मुहरें और सामग्री"
+        },
+        "C": {
+          "en": "Steam engines",
+          "hi": "भाप इंजन"
+        },
+        "D": {
+          "en": "Printed maps",
+          "hi": "मुद्रित नक्शे"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Artefacts and raw materials indicate exchange with distant regions.",
+      "explanation_hi": "कलाकृतियाँ और कच्चा माल दूरस्थ क्षेत्रों से विनिमय का संकेत देते हैं।"
+    },
+    {
+      "id": "HIST-01-088",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which region supplied lapis lazuli to Harappan networks?",
+      "question_hi": "हड़प्पाई व्यापार-जाल को लैपिस लाजुली किस क्षेत्र से मिलता था?",
+      "options": {
+        "A": {
+          "en": "Australia",
+          "hi": "ऑस्ट्रेलिया"
+        },
+        "B": {
+          "en": "Sri Lanka",
+          "hi": "श्रीलंका"
+        },
+        "C": {
+          "en": "Japan",
+          "hi": "जापान"
+        },
+        "D": {
+          "en": "Afghanistan region",
+          "hi": "अफ़गानिस्तान क्षेत्र"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Lapis lazuli was obtained through networks linked to Afghanistan.",
+      "explanation_hi": "लैपिस लाजुली अफ़गानिस्तान से जुड़े व्यापार-जालों द्वारा प्राप्त होता था।"
+    },
+    {
+      "id": "HIST-01-089",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which region supplied lapis lazuli to Harappan networks?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई व्यापार-जाल को लैपिस लाजुली किस क्षेत्र से मिलता था?",
+      "options": {
+        "A": {
+          "en": "Japan",
+          "hi": "जापान"
+        },
+        "B": {
+          "en": "Australia",
+          "hi": "ऑस्ट्रेलिया"
+        },
+        "C": {
+          "en": "Afghanistan region",
+          "hi": "अफ़गानिस्तान क्षेत्र"
+        },
+        "D": {
+          "en": "Sri Lanka",
+          "hi": "श्रीलंका"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Lapis lazuli was obtained through networks linked to Afghanistan.",
+      "explanation_hi": "लैपिस लाजुली अफ़गानिस्तान से जुड़े व्यापार-जालों द्वारा प्राप्त होता था।"
+    },
+    {
+      "id": "HIST-01-090",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which region supplied lapis lazuli to Harappan networks?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई व्यापार-जाल को लैपिस लाजुली किस क्षेत्र से मिलता था?",
+      "options": {
+        "A": {
+          "en": "Japan",
+          "hi": "जापान"
+        },
+        "B": {
+          "en": "Sri Lanka",
+          "hi": "श्रीलंका"
+        },
+        "C": {
+          "en": "Australia",
+          "hi": "ऑस्ट्रेलिया"
+        },
+        "D": {
+          "en": "Afghanistan region",
+          "hi": "अफ़गानिस्तान क्षेत्र"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Lapis lazuli was obtained through networks linked to Afghanistan.",
+      "explanation_hi": "लैपिस लाजुली अफ़गानिस्तान से जुड़े व्यापार-जालों द्वारा प्राप्त होता था।"
+    },
+    {
+      "id": "HIST-01-091",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What is a common feature of Harappan city drainage?",
+      "question_hi": "हड़प्पाई नगरों की जल-निकासी की सामान्य विशेषता क्या थी?",
+      "options": {
+        "A": {
+          "en": "No drainage",
+          "hi": "जल-निकासी नहीं"
+        },
+        "B": {
+          "en": "Open sewers only",
+          "hi": "केवल खुली नालियाँ"
+        },
+        "C": {
+          "en": "Covered drains",
+          "hi": "ढकी हुई नालियाँ"
+        },
+        "D": {
+          "en": "Plastic pipes",
+          "hi": "प्लास्टिक पाइप"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Many streets had covered drains connected to houses.",
+      "explanation_hi": "कई सड़कों पर घरों से जुड़ी ढकी हुई नालियाँ थीं।"
+    },
+    {
+      "id": "HIST-01-092",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What is a common feature of Harappan city drainage?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई नगरों की जल-निकासी की सामान्य विशेषता क्या थी?",
+      "options": {
+        "A": {
+          "en": "Open sewers only",
+          "hi": "केवल खुली नालियाँ"
+        },
+        "B": {
+          "en": "No drainage",
+          "hi": "जल-निकासी नहीं"
+        },
+        "C": {
+          "en": "Plastic pipes",
+          "hi": "प्लास्टिक पाइप"
+        },
+        "D": {
+          "en": "Covered drains",
+          "hi": "ढकी हुई नालियाँ"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Many streets had covered drains connected to houses.",
+      "explanation_hi": "कई सड़कों पर घरों से जुड़ी ढकी हुई नालियाँ थीं।"
+    },
+    {
+      "id": "HIST-01-093",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What is a common feature of Harappan city drainage?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई नगरों की जल-निकासी की सामान्य विशेषता क्या थी?",
+      "options": {
+        "A": {
+          "en": "No drainage",
+          "hi": "जल-निकासी नहीं"
+        },
+        "B": {
+          "en": "Plastic pipes",
+          "hi": "प्लास्टिक पाइप"
+        },
+        "C": {
+          "en": "Covered drains",
+          "hi": "ढकी हुई नालियाँ"
+        },
+        "D": {
+          "en": "Open sewers only",
+          "hi": "केवल खुली नालियाँ"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Many streets had covered drains connected to houses.",
+      "explanation_hi": "कई सड़कों पर घरों से जुड़ी ढकी हुई नालियाँ थीं।"
+    },
+    {
+      "id": "HIST-01-094",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which area was often elevated and fortified in Harappan cities?",
+      "question_hi": "हड़प्पाई नगरों का कौन-सा भाग प्रायः ऊँचा और किलेबंद होता था?",
+      "options": {
+        "A": {
+          "en": "Lower town",
+          "hi": "निचला नगर"
+        },
+        "B": {
+          "en": "Market garden",
+          "hi": "बाज़ार उद्यान"
+        },
+        "C": {
+          "en": "Dockyard",
+          "hi": "गोदीवाड़ा"
+        },
+        "D": {
+          "en": "Citadel",
+          "hi": "दुर्ग क्षेत्र"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "The citadel was often built on a raised area.",
+      "explanation_hi": "दुर्ग क्षेत्र प्रायः ऊँचे स्थान पर बनाया जाता था।"
+    },
+    {
+      "id": "HIST-01-095",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which area was often elevated and fortified in Harappan cities?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई नगरों का कौन-सा भाग प्रायः ऊँचा और किलेबंद होता था?",
+      "options": {
+        "A": {
+          "en": "Lower town",
+          "hi": "निचला नगर"
+        },
+        "B": {
+          "en": "Market garden",
+          "hi": "बाज़ार उद्यान"
+        },
+        "C": {
+          "en": "Citadel",
+          "hi": "दुर्ग क्षेत्र"
+        },
+        "D": {
+          "en": "Dockyard",
+          "hi": "गोदीवाड़ा"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "The citadel was often built on a raised area.",
+      "explanation_hi": "दुर्ग क्षेत्र प्रायः ऊँचे स्थान पर बनाया जाता था।"
+    },
+    {
+      "id": "HIST-01-096",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which area was often elevated and fortified in Harappan cities?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई नगरों का कौन-सा भाग प्रायः ऊँचा और किलेबंद होता था?",
+      "options": {
+        "A": {
+          "en": "Citadel",
+          "hi": "दुर्ग क्षेत्र"
+        },
+        "B": {
+          "en": "Market garden",
+          "hi": "बाज़ार उद्यान"
+        },
+        "C": {
+          "en": "Lower town",
+          "hi": "निचला नगर"
+        },
+        "D": {
+          "en": "Dockyard",
+          "hi": "गोदीवाड़ा"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "The citadel was often built on a raised area.",
+      "explanation_hi": "दुर्ग क्षेत्र प्रायः ऊँचे स्थान पर बनाया जाता था।"
+    },
+    {
+      "id": "HIST-01-097",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What is the lower town in Harappan city planning?",
+      "question_hi": "हड़प्पाई नगर योजना में निचला नगर क्या था?",
+      "options": {
+        "A": {
+          "en": "A residential urban area",
+          "hi": "आवासीय नगरीय क्षेत्र"
+        },
+        "B": {
+          "en": "A water tank",
+          "hi": "जल टंकी"
+        },
+        "C": {
+          "en": "A mountain fort",
+          "hi": "पहाड़ी किला"
+        },
+        "D": {
+          "en": "A royal cemetery only",
+          "hi": "केवल शाही कब्रिस्तान"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "The lower town contained residential areas and other activities.",
+      "explanation_hi": "निचले नगर में आवासीय क्षेत्र और अन्य गतिविधियाँ थीं।"
+    },
+    {
+      "id": "HIST-01-098",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What is the lower town in Harappan city planning?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई नगर योजना में निचला नगर क्या था?",
+      "options": {
+        "A": {
+          "en": "A water tank",
+          "hi": "जल टंकी"
+        },
+        "B": {
+          "en": "A royal cemetery only",
+          "hi": "केवल शाही कब्रिस्तान"
+        },
+        "C": {
+          "en": "A residential urban area",
+          "hi": "आवासीय नगरीय क्षेत्र"
+        },
+        "D": {
+          "en": "A mountain fort",
+          "hi": "पहाड़ी किला"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "The lower town contained residential areas and other activities.",
+      "explanation_hi": "निचले नगर में आवासीय क्षेत्र और अन्य गतिविधियाँ थीं।"
+    },
+    {
+      "id": "HIST-01-099",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What is the lower town in Harappan city planning?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई नगर योजना में निचला नगर क्या था?",
+      "options": {
+        "A": {
+          "en": "A royal cemetery only",
+          "hi": "केवल शाही कब्रिस्तान"
+        },
+        "B": {
+          "en": "A water tank",
+          "hi": "जल टंकी"
+        },
+        "C": {
+          "en": "A residential urban area",
+          "hi": "आवासीय नगरीय क्षेत्र"
+        },
+        "D": {
+          "en": "A mountain fort",
+          "hi": "पहाड़ी किला"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "The lower town contained residential areas and other activities.",
+      "explanation_hi": "निचले नगर में आवासीय क्षेत्र और अन्य गतिविधियाँ थीं।"
+    },
+    {
+      "id": "HIST-01-100",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which site is known for a signboard-like inscription?",
+      "question_hi": "कौन-सा स्थल संकेत-पट्ट जैसी लिपि के लिए प्रसिद्ध है?",
+      "options": {
+        "A": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "B": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "C": {
+          "en": "Chanhudaro",
+          "hi": "चन्हूदड़ो"
+        },
+        "D": {
+          "en": "Alamgirpur",
+          "hi": "आलमगीरपुर"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Dholavira yielded a large inscription often described as a signboard.",
+      "explanation_hi": "धोलावीरा से एक बड़ा अभिलेख मिला जिसे संकेत-पट्ट जैसा बताया जाता है।"
+    },
+    {
+      "id": "HIST-01-101",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which site is known for a signboard-like inscription?",
+      "question_hi": "सही उत्तर चुनें: कौन-सा स्थल संकेत-पट्ट जैसी लिपि के लिए प्रसिद्ध है?",
+      "options": {
+        "A": {
+          "en": "Alamgirpur",
+          "hi": "आलमगीरपुर"
+        },
+        "B": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "C": {
+          "en": "Chanhudaro",
+          "hi": "चन्हूदड़ो"
+        },
+        "D": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Dholavira yielded a large inscription often described as a signboard.",
+      "explanation_hi": "धोलावीरा से एक बड़ा अभिलेख मिला जिसे संकेत-पट्ट जैसा बताया जाता है।"
+    },
+    {
+      "id": "HIST-01-102",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which site is known for a signboard-like inscription?",
+      "question_hi": "सही विकल्प पहचानें। कौन-सा स्थल संकेत-पट्ट जैसी लिपि के लिए प्रसिद्ध है?",
+      "options": {
+        "A": {
+          "en": "Chanhudaro",
+          "hi": "चन्हूदड़ो"
+        },
+        "B": {
+          "en": "Alamgirpur",
+          "hi": "आलमगीरपुर"
+        },
+        "C": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "D": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Dholavira yielded a large inscription often described as a signboard.",
+      "explanation_hi": "धोलावीरा से एक बड़ा अभिलेख मिला जिसे संकेत-पट्ट जैसा बताया जाता है।"
+    },
+    {
+      "id": "HIST-01-103",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which Harappan site is in present-day Pakistan's Punjab?",
+      "question_hi": "वर्तमान पाकिस्तान के पंजाब में कौन-सा हड़प्पाई स्थल है?",
+      "options": {
+        "A": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "B": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "C": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "D": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Harappa is in Punjab, Pakistan.",
+      "explanation_hi": "हड़प्पा पाकिस्तान के पंजाब में स्थित है।"
+    },
+    {
+      "id": "HIST-01-104",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which Harappan site is in present-day Pakistan's Punjab?",
+      "question_hi": "सही उत्तर चुनें: वर्तमान पाकिस्तान के पंजाब में कौन-सा हड़प्पाई स्थल है?",
+      "options": {
+        "A": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "B": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "C": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "D": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Harappa is in Punjab, Pakistan.",
+      "explanation_hi": "हड़प्पा पाकिस्तान के पंजाब में स्थित है।"
+    },
+    {
+      "id": "HIST-01-105",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which Harappan site is in present-day Pakistan's Punjab?",
+      "question_hi": "सही विकल्प पहचानें। वर्तमान पाकिस्तान के पंजाब में कौन-सा हड़प्पाई स्थल है?",
+      "options": {
+        "A": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "B": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "C": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "D": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Harappa is in Punjab, Pakistan.",
+      "explanation_hi": "हड़प्पा पाकिस्तान के पंजाब में स्थित है।"
+    },
+    {
+      "id": "HIST-01-106",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What is the approximate period of the Mature Harappan phase?",
+      "question_hi": "परिपक्व हड़प्पा चरण का लगभग समय क्या है?",
+      "options": {
+        "A": {
+          "en": "2600–1900 BCE",
+          "hi": "2600–1900 ईसा पूर्व"
+        },
+        "B": {
+          "en": "320–550 CE",
+          "hi": "320–550 ईस्वी"
+        },
+        "C": {
+          "en": "1500–600 BCE",
+          "hi": "1500–600 ईसा पूर्व"
+        },
+        "D": {
+          "en": "600–300 BCE",
+          "hi": "600–300 ईसा पूर्व"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "The Mature Harappan phase is generally dated to about 2600–1900 BCE.",
+      "explanation_hi": "परिपक्व हड़प्पा चरण सामान्यतः लगभग 2600–1900 ईसा पूर्व माना जाता है।"
+    },
+    {
+      "id": "HIST-01-107",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What is the approximate period of the Mature Harappan phase?",
+      "question_hi": "सही उत्तर चुनें: परिपक्व हड़प्पा चरण का लगभग समय क्या है?",
+      "options": {
+        "A": {
+          "en": "600–300 BCE",
+          "hi": "600–300 ईसा पूर्व"
+        },
+        "B": {
+          "en": "2600–1900 BCE",
+          "hi": "2600–1900 ईसा पूर्व"
+        },
+        "C": {
+          "en": "320–550 CE",
+          "hi": "320–550 ईस्वी"
+        },
+        "D": {
+          "en": "1500–600 BCE",
+          "hi": "1500–600 ईसा पूर्व"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "The Mature Harappan phase is generally dated to about 2600–1900 BCE.",
+      "explanation_hi": "परिपक्व हड़प्पा चरण सामान्यतः लगभग 2600–1900 ईसा पूर्व माना जाता है।"
+    },
+    {
+      "id": "HIST-01-108",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What is the approximate period of the Mature Harappan phase?",
+      "question_hi": "सही विकल्प पहचानें। परिपक्व हड़प्पा चरण का लगभग समय क्या है?",
+      "options": {
+        "A": {
+          "en": "320–550 CE",
+          "hi": "320–550 ईस्वी"
+        },
+        "B": {
+          "en": "600–300 BCE",
+          "hi": "600–300 ईसा पूर्व"
+        },
+        "C": {
+          "en": "2600–1900 BCE",
+          "hi": "2600–1900 ईसा पूर्व"
+        },
+        "D": {
+          "en": "1500–600 BCE",
+          "hi": "1500–600 ईसा पूर्व"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "The Mature Harappan phase is generally dated to about 2600–1900 BCE.",
+      "explanation_hi": "परिपक्व हड़प्पा चरण सामान्यतः लगभग 2600–1900 ईसा पूर्व माना जाता है।"
+    },
+    {
+      "id": "HIST-01-109",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What was a major raw material for bead-making?",
+      "question_hi": "मनके बनाने का एक प्रमुख कच्चा माल क्या था?",
+      "options": {
+        "A": {
+          "en": "Paper",
+          "hi": "कर्नेलियन"
+        },
+        "B": {
+          "en": "Coal tar",
+          "hi": "कोलतार"
+        },
+        "C": {
+          "en": "Rubber",
+          "hi": "रबर"
+        },
+        "D": {
+          "en": "Carnelian",
+          "hi": "कार्नेलियन"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Carnelian was widely used for making beads.",
+      "explanation_hi": "मनके बनाने में कार्नेलियन का व्यापक उपयोग होता था।"
+    },
+    {
+      "id": "HIST-01-110",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What was a major raw material for bead-making?",
+      "question_hi": "सही उत्तर चुनें: मनके बनाने का एक प्रमुख कच्चा माल क्या था?",
+      "options": {
+        "A": {
+          "en": "Coal tar",
+          "hi": "कोलतार"
+        },
+        "B": {
+          "en": "Paper",
+          "hi": "कर्नेलियन"
+        },
+        "C": {
+          "en": "Carnelian",
+          "hi": "कार्नेलियन"
+        },
+        "D": {
+          "en": "Rubber",
+          "hi": "रबर"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Carnelian was widely used for making beads.",
+      "explanation_hi": "मनके बनाने में कार्नेलियन का व्यापक उपयोग होता था।"
+    },
+    {
+      "id": "HIST-01-111",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What was a major raw material for bead-making?",
+      "question_hi": "सही विकल्प पहचानें। मनके बनाने का एक प्रमुख कच्चा माल क्या था?",
+      "options": {
+        "A": {
+          "en": "Rubber",
+          "hi": "रबर"
+        },
+        "B": {
+          "en": "Carnelian",
+          "hi": "कार्नेलियन"
+        },
+        "C": {
+          "en": "Paper",
+          "hi": "कर्नेलियन"
+        },
+        "D": {
+          "en": "Coal tar",
+          "hi": "कोलतार"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Carnelian was widely used for making beads.",
+      "explanation_hi": "मनके बनाने में कार्नेलियन का व्यापक उपयोग होता था।"
+    },
+    {
+      "id": "HIST-01-112",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which craft was prominent at Chanhudaro?",
+      "question_hi": "चन्हूदड़ो में कौन-सा शिल्प प्रमुख था?",
+      "options": {
+        "A": {
+          "en": "Bead-making",
+          "hi": "मनका निर्माण"
+        },
+        "B": {
+          "en": "Silk weaving",
+          "hi": "रेशम बुनाई"
+        },
+        "C": {
+          "en": "Paper-making",
+          "hi": "कागज़ निर्माण"
+        },
+        "D": {
+          "en": "Shipbuilding",
+          "hi": "जहाज़ निर्माण"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Chanhudaro is associated with bead-making and other crafts.",
+      "explanation_hi": "चन्हूदड़ो मनका निर्माण और अन्य शिल्पों से जुड़ा है।"
+    },
+    {
+      "id": "HIST-01-113",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which craft was prominent at Chanhudaro?",
+      "question_hi": "सही उत्तर चुनें: चन्हूदड़ो में कौन-सा शिल्प प्रमुख था?",
+      "options": {
+        "A": {
+          "en": "Paper-making",
+          "hi": "कागज़ निर्माण"
+        },
+        "B": {
+          "en": "Bead-making",
+          "hi": "मनका निर्माण"
+        },
+        "C": {
+          "en": "Shipbuilding",
+          "hi": "जहाज़ निर्माण"
+        },
+        "D": {
+          "en": "Silk weaving",
+          "hi": "रेशम बुनाई"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Chanhudaro is associated with bead-making and other crafts.",
+      "explanation_hi": "चन्हूदड़ो मनका निर्माण और अन्य शिल्पों से जुड़ा है।"
+    },
+    {
+      "id": "HIST-01-114",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which craft was prominent at Chanhudaro?",
+      "question_hi": "सही विकल्प पहचानें। चन्हूदड़ो में कौन-सा शिल्प प्रमुख था?",
+      "options": {
+        "A": {
+          "en": "Bead-making",
+          "hi": "मनका निर्माण"
+        },
+        "B": {
+          "en": "Paper-making",
+          "hi": "कागज़ निर्माण"
+        },
+        "C": {
+          "en": "Shipbuilding",
+          "hi": "जहाज़ निर्माण"
+        },
+        "D": {
+          "en": "Silk weaving",
+          "hi": "रेशम बुनाई"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Chanhudaro is associated with bead-making and other crafts.",
+      "explanation_hi": "चन्हूदड़ो मनका निर्माण और अन्य शिल्पों से जुड़ा है।"
+    },
+    {
+      "id": "HIST-01-115",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which object was used as a seal by Harappans?",
+      "question_hi": "हड़प्पावासी किस वस्तु का उपयोग मुहर के रूप में करते थे?",
+      "options": {
+        "A": {
+          "en": "Carved steatite seal",
+          "hi": "नक्काशीदार सेलखड़ी की मुहर"
+        },
+        "B": {
+          "en": "Printed paper stamp",
+          "hi": "मुद्रित कागज़ी टिकट"
+        },
+        "C": {
+          "en": "Iron coin",
+          "hi": "लोहे का सिक्का"
+        },
+        "D": {
+          "en": "Wooden ticket",
+          "hi": "लकड़ी का टिकट"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Carved seals were used in identification and exchange contexts.",
+      "explanation_hi": "नक्काशीदार मुहरों का उपयोग पहचान और विनिमय के संदर्भों में होता था।"
+    },
+    {
+      "id": "HIST-01-116",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which object was used as a seal by Harappans?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पावासी किस वस्तु का उपयोग मुहर के रूप में करते थे?",
+      "options": {
+        "A": {
+          "en": "Carved steatite seal",
+          "hi": "नक्काशीदार सेलखड़ी की मुहर"
+        },
+        "B": {
+          "en": "Printed paper stamp",
+          "hi": "मुद्रित कागज़ी टिकट"
+        },
+        "C": {
+          "en": "Iron coin",
+          "hi": "लोहे का सिक्का"
+        },
+        "D": {
+          "en": "Wooden ticket",
+          "hi": "लकड़ी का टिकट"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Carved seals were used in identification and exchange contexts.",
+      "explanation_hi": "नक्काशीदार मुहरों का उपयोग पहचान और विनिमय के संदर्भों में होता था।"
+    },
+    {
+      "id": "HIST-01-117",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which object was used as a seal by Harappans?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पावासी किस वस्तु का उपयोग मुहर के रूप में करते थे?",
+      "options": {
+        "A": {
+          "en": "Printed paper stamp",
+          "hi": "मुद्रित कागज़ी टिकट"
+        },
+        "B": {
+          "en": "Carved steatite seal",
+          "hi": "नक्काशीदार सेलखड़ी की मुहर"
+        },
+        "C": {
+          "en": "Wooden ticket",
+          "hi": "लकड़ी का टिकट"
+        },
+        "D": {
+          "en": "Iron coin",
+          "hi": "लोहे का सिक्का"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Carved seals were used in identification and exchange contexts.",
+      "explanation_hi": "नक्काशीदार मुहरों का उपयोग पहचान और विनिमय के संदर्भों में होता था।"
+    },
+    {
+      "id": "HIST-01-118",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What kind of evidence helps archaeologists study Harappan diet?",
+      "question_hi": "हड़प्पाई भोजन का अध्ययन करने में पुरातत्वविदों को किस प्रकार का साक्ष्य मदद करता है?",
+      "options": {
+        "A": {
+          "en": "Modern menus",
+          "hi": "आधुनिक मेन्यू"
+        },
+        "B": {
+          "en": "Radio records",
+          "hi": "रेडियो रिकॉर्ड"
+        },
+        "C": {
+          "en": "Printed recipes",
+          "hi": "मुद्रित व्यंजन-पुस्तकें"
+        },
+        "D": {
+          "en": "Plant remains and animal bones",
+          "hi": "वनस्पति अवशेष और पशु अस्थियाँ"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Seeds, grains and animal bones help reconstruct diet.",
+      "explanation_hi": "बीज, अनाज और पशु अस्थियाँ भोजन का पुनर्निर्माण करने में मदद करते हैं।"
+    },
+    {
+      "id": "HIST-01-119",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What kind of evidence helps archaeologists study Harappan diet?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई भोजन का अध्ययन करने में पुरातत्वविदों को किस प्रकार का साक्ष्य मदद करता है?",
+      "options": {
+        "A": {
+          "en": "Plant remains and animal bones",
+          "hi": "वनस्पति अवशेष और पशु अस्थियाँ"
+        },
+        "B": {
+          "en": "Radio records",
+          "hi": "रेडियो रिकॉर्ड"
+        },
+        "C": {
+          "en": "Printed recipes",
+          "hi": "मुद्रित व्यंजन-पुस्तकें"
+        },
+        "D": {
+          "en": "Modern menus",
+          "hi": "आधुनिक मेन्यू"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Seeds, grains and animal bones help reconstruct diet.",
+      "explanation_hi": "बीज, अनाज और पशु अस्थियाँ भोजन का पुनर्निर्माण करने में मदद करते हैं।"
+    },
+    {
+      "id": "HIST-01-120",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What kind of evidence helps archaeologists study Harappan diet?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई भोजन का अध्ययन करने में पुरातत्वविदों को किस प्रकार का साक्ष्य मदद करता है?",
+      "options": {
+        "A": {
+          "en": "Plant remains and animal bones",
+          "hi": "वनस्पति अवशेष और पशु अस्थियाँ"
+        },
+        "B": {
+          "en": "Printed recipes",
+          "hi": "मुद्रित व्यंजन-पुस्तकें"
+        },
+        "C": {
+          "en": "Modern menus",
+          "hi": "आधुनिक मेन्यू"
+        },
+        "D": {
+          "en": "Radio records",
+          "hi": "रेडियो रिकॉर्ड"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Seeds, grains and animal bones help reconstruct diet.",
+      "explanation_hi": "बीज, अनाज और पशु अस्थियाँ भोजन का पुनर्निर्माण करने में मदद करते हैं।"
+    },
+    {
+      "id": "HIST-01-121",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which animal remains can indicate domestication and food habits?",
+      "question_hi": "किस पशु के अवशेष पालतूकरण और भोजन की आदतों का संकेत दे सकते हैं?",
+      "options": {
+        "A": {
+          "en": "Kangaroo",
+          "hi": "कंगारू"
+        },
+        "B": {
+          "en": "Penguin",
+          "hi": "पेंगुइन"
+        },
+        "C": {
+          "en": "Cattle",
+          "hi": "मवेशी"
+        },
+        "D": {
+          "en": "Polar bear",
+          "hi": "ध्रुवीय भालू"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Animal bones provide evidence about domestication and food practices.",
+      "explanation_hi": "पशु अस्थियाँ पालतूकरण और भोजन संबंधी प्रथाओं का साक्ष्य देती हैं।"
+    },
+    {
+      "id": "HIST-01-122",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which animal remains can indicate domestication and food habits?",
+      "question_hi": "सही उत्तर चुनें: किस पशु के अवशेष पालतूकरण और भोजन की आदतों का संकेत दे सकते हैं?",
+      "options": {
+        "A": {
+          "en": "Cattle",
+          "hi": "मवेशी"
+        },
+        "B": {
+          "en": "Penguin",
+          "hi": "पेंगुइन"
+        },
+        "C": {
+          "en": "Polar bear",
+          "hi": "ध्रुवीय भालू"
+        },
+        "D": {
+          "en": "Kangaroo",
+          "hi": "कंगारू"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Animal bones provide evidence about domestication and food practices.",
+      "explanation_hi": "पशु अस्थियाँ पालतूकरण और भोजन संबंधी प्रथाओं का साक्ष्य देती हैं।"
+    },
+    {
+      "id": "HIST-01-123",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which animal remains can indicate domestication and food habits?",
+      "question_hi": "सही विकल्प पहचानें। किस पशु के अवशेष पालतूकरण और भोजन की आदतों का संकेत दे सकते हैं?",
+      "options": {
+        "A": {
+          "en": "Kangaroo",
+          "hi": "कंगारू"
+        },
+        "B": {
+          "en": "Penguin",
+          "hi": "पेंगुइन"
+        },
+        "C": {
+          "en": "Polar bear",
+          "hi": "ध्रुवीय भालू"
+        },
+        "D": {
+          "en": "Cattle",
+          "hi": "मवेशी"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Animal bones provide evidence about domestication and food practices.",
+      "explanation_hi": "पशु अस्थियाँ पालतूकरण और भोजन संबंधी प्रथाओं का साक्ष्य देती हैं।"
+    },
+    {
+      "id": "HIST-01-124",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What can the uniformity of bricks suggest?",
+      "question_hi": "ईंटों की एकरूपता किस बात का संकेत दे सकती है?",
+      "options": {
+        "A": {
+          "en": "No construction planning",
+          "hi": "निर्माण योजना का अभाव"
+        },
+        "B": {
+          "en": "Use of modern machines",
+          "hi": "आधुनिक मशीनों का उपयोग"
+        },
+        "C": {
+          "en": "Shared standards and planning",
+          "hi": "साझा मानक और योजना"
+        },
+        "D": {
+          "en": "Absence of settlements",
+          "hi": "बस्तियों का अभाव"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Standard brick proportions suggest shared practices and planning.",
+      "explanation_hi": "ईंटों के मानक अनुपात साझा प्रथाओं और योजना का संकेत देते हैं।"
+    },
+    {
+      "id": "HIST-01-125",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What can the uniformity of bricks suggest?",
+      "question_hi": "सही उत्तर चुनें: ईंटों की एकरूपता किस बात का संकेत दे सकती है?",
+      "options": {
+        "A": {
+          "en": "Shared standards and planning",
+          "hi": "साझा मानक और योजना"
+        },
+        "B": {
+          "en": "Absence of settlements",
+          "hi": "बस्तियों का अभाव"
+        },
+        "C": {
+          "en": "Use of modern machines",
+          "hi": "आधुनिक मशीनों का उपयोग"
+        },
+        "D": {
+          "en": "No construction planning",
+          "hi": "निर्माण योजना का अभाव"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Standard brick proportions suggest shared practices and planning.",
+      "explanation_hi": "ईंटों के मानक अनुपात साझा प्रथाओं और योजना का संकेत देते हैं।"
+    },
+    {
+      "id": "HIST-01-126",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What can the uniformity of bricks suggest?",
+      "question_hi": "सही विकल्प पहचानें। ईंटों की एकरूपता किस बात का संकेत दे सकती है?",
+      "options": {
+        "A": {
+          "en": "Use of modern machines",
+          "hi": "आधुनिक मशीनों का उपयोग"
+        },
+        "B": {
+          "en": "No construction planning",
+          "hi": "निर्माण योजना का अभाव"
+        },
+        "C": {
+          "en": "Shared standards and planning",
+          "hi": "साझा मानक और योजना"
+        },
+        "D": {
+          "en": "Absence of settlements",
+          "hi": "बस्तियों का अभाव"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Standard brick proportions suggest shared practices and planning.",
+      "explanation_hi": "ईंटों के मानक अनुपात साझा प्रथाओं और योजना का संकेत देते हैं।"
+    },
+    {
+      "id": "HIST-01-127",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which statement about Harappan political authority is safest?",
+      "question_hi": "हड़प्पाई राजनीतिक सत्ता के बारे में कौन-सा कथन अधिक सावधानीपूर्ण है?",
+      "options": {
+        "A": {
+          "en": "There were modern parliaments",
+          "hi": "आधुनिक संसदें थीं"
+        },
+        "B": {
+          "en": "It had written democratic elections",
+          "hi": "लिखित लोकतांत्रिक चुनाव होते थे"
+        },
+        "C": {
+          "en": "A single emperor is proven",
+          "hi": "एक सम्राट निश्चित रूप से सिद्ध है"
+        },
+        "D": {
+          "en": "Its exact form is still debated",
+          "hi": "इसका सटीक स्वरूप अभी भी विवादित है"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Archaeological evidence does not establish one universally accepted model of authority.",
+      "explanation_hi": "पुरातात्विक साक्ष्य सत्ता के एक सर्वमान्य स्वरूप को निश्चित नहीं करते।"
+    },
+    {
+      "id": "HIST-01-128",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which statement about Harappan political authority is safest?",
+      "question_hi": "सही उत्तर चुनें: हड़प्पाई राजनीतिक सत्ता के बारे में कौन-सा कथन अधिक सावधानीपूर्ण है?",
+      "options": {
+        "A": {
+          "en": "There were modern parliaments",
+          "hi": "आधुनिक संसदें थीं"
+        },
+        "B": {
+          "en": "Its exact form is still debated",
+          "hi": "इसका सटीक स्वरूप अभी भी विवादित है"
+        },
+        "C": {
+          "en": "A single emperor is proven",
+          "hi": "एक सम्राट निश्चित रूप से सिद्ध है"
+        },
+        "D": {
+          "en": "It had written democratic elections",
+          "hi": "लिखित लोकतांत्रिक चुनाव होते थे"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Archaeological evidence does not establish one universally accepted model of authority.",
+      "explanation_hi": "पुरातात्विक साक्ष्य सत्ता के एक सर्वमान्य स्वरूप को निश्चित नहीं करते।"
+    },
+    {
+      "id": "HIST-01-129",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which statement about Harappan political authority is safest?",
+      "question_hi": "सही विकल्प पहचानें। हड़प्पाई राजनीतिक सत्ता के बारे में कौन-सा कथन अधिक सावधानीपूर्ण है?",
+      "options": {
+        "A": {
+          "en": "There were modern parliaments",
+          "hi": "आधुनिक संसदें थीं"
+        },
+        "B": {
+          "en": "A single emperor is proven",
+          "hi": "एक सम्राट निश्चित रूप से सिद्ध है"
+        },
+        "C": {
+          "en": "Its exact form is still debated",
+          "hi": "इसका सटीक स्वरूप अभी भी विवादित है"
+        },
+        "D": {
+          "en": "It had written democratic elections",
+          "hi": "लिखित लोकतांत्रिक चुनाव होते थे"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Archaeological evidence does not establish one universally accepted model of authority.",
+      "explanation_hi": "पुरातात्विक साक्ष्य सत्ता के एक सर्वमान्य स्वरूप को निश्चित नहीं करते।"
+    },
+    {
+      "id": "HIST-01-130",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What happened to many Harappan urban centres after about 1900 BCE?",
+      "question_hi": "लगभग 1900 ईसा पूर्व के बाद कई हड़प्पाई नगर केंद्रों के साथ क्या हुआ?",
+      "options": {
+        "A": {
+          "en": "They became modern capitals",
+          "hi": "वे आधुनिक राजधानी बने"
+        },
+        "B": {
+          "en": "Many were abandoned or transformed",
+          "hi": "कई छोड़ दिए गए या बदल गए"
+        },
+        "C": {
+          "en": "They expanded into empires",
+          "hi": "वे साम्राज्य बनकर फैल गए"
+        },
+        "D": {
+          "en": "They were all buried by volcanoes",
+          "hi": "वे सभी ज्वालामुखी से दब गए"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Many urban centres declined and settlement patterns changed after this period.",
+      "explanation_hi": "इस अवधि के बाद कई नगर केंद्रों का पतन हुआ और बस्तियों के स्वरूप बदले।"
+    },
+    {
+      "id": "HIST-01-131",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What happened to many Harappan urban centres after about 1900 BCE?",
+      "question_hi": "सही उत्तर चुनें: लगभग 1900 ईसा पूर्व के बाद कई हड़प्पाई नगर केंद्रों के साथ क्या हुआ?",
+      "options": {
+        "A": {
+          "en": "They were all buried by volcanoes",
+          "hi": "वे सभी ज्वालामुखी से दब गए"
+        },
+        "B": {
+          "en": "They expanded into empires",
+          "hi": "वे साम्राज्य बनकर फैल गए"
+        },
+        "C": {
+          "en": "Many were abandoned or transformed",
+          "hi": "कई छोड़ दिए गए या बदल गए"
+        },
+        "D": {
+          "en": "They became modern capitals",
+          "hi": "वे आधुनिक राजधानी बने"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Many urban centres declined and settlement patterns changed after this period.",
+      "explanation_hi": "इस अवधि के बाद कई नगर केंद्रों का पतन हुआ और बस्तियों के स्वरूप बदले।"
+    },
+    {
+      "id": "HIST-01-132",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What happened to many Harappan urban centres after about 1900 BCE?",
+      "question_hi": "सही विकल्प पहचानें। लगभग 1900 ईसा पूर्व के बाद कई हड़प्पाई नगर केंद्रों के साथ क्या हुआ?",
+      "options": {
+        "A": {
+          "en": "They were all buried by volcanoes",
+          "hi": "वे सभी ज्वालामुखी से दब गए"
+        },
+        "B": {
+          "en": "They expanded into empires",
+          "hi": "वे साम्राज्य बनकर फैल गए"
+        },
+        "C": {
+          "en": "Many were abandoned or transformed",
+          "hi": "कई छोड़ दिए गए या बदल गए"
+        },
+        "D": {
+          "en": "They became modern capitals",
+          "hi": "वे आधुनिक राजधानी बने"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Many urban centres declined and settlement patterns changed after this period.",
+      "explanation_hi": "इस अवधि के बाद कई नगर केंद्रों का पतन हुआ और बस्तियों के स्वरूप बदले।"
+    },
+    {
+      "id": "HIST-01-133",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which is an important Harappan site in Uttar Pradesh?",
+      "question_hi": "उत्तर प्रदेश का एक महत्वपूर्ण हड़प्पाई स्थल कौन-सा है?",
+      "options": {
+        "A": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "B": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "C": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "D": {
+          "en": "Alamgirpur",
+          "hi": "आलमगीरपुर"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Alamgirpur is a Harappan site in Uttar Pradesh.",
+      "explanation_hi": "आलमगीरपुर उत्तर प्रदेश का हड़प्पाई स्थल है।"
+    },
+    {
+      "id": "HIST-01-134",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which is an important Harappan site in Uttar Pradesh?",
+      "question_hi": "सही उत्तर चुनें: उत्तर प्रदेश का एक महत्वपूर्ण हड़प्पाई स्थल कौन-सा है?",
+      "options": {
+        "A": {
+          "en": "Alamgirpur",
+          "hi": "आलमगीरपुर"
+        },
+        "B": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "C": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "D": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Alamgirpur is a Harappan site in Uttar Pradesh.",
+      "explanation_hi": "आलमगीरपुर उत्तर प्रदेश का हड़प्पाई स्थल है।"
+    },
+    {
+      "id": "HIST-01-135",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which is an important Harappan site in Uttar Pradesh?",
+      "question_hi": "सही विकल्प पहचानें। उत्तर प्रदेश का एक महत्वपूर्ण हड़प्पाई स्थल कौन-सा है?",
+      "options": {
+        "A": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "B": {
+          "en": "Alamgirpur",
+          "hi": "आलमगीरपुर"
+        },
+        "C": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "D": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Alamgirpur is a Harappan site in Uttar Pradesh.",
+      "explanation_hi": "आलमगीरपुर उत्तर प्रदेश का हड़प्पाई स्थल है।"
+    },
+    {
+      "id": "HIST-01-136",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which Harappan site is associated with Gujarat's Kutch region?",
+      "question_hi": "गुजरात के कच्छ क्षेत्र से कौन-सा हड़प्पाई स्थल जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "B": {
+          "en": "Ropar",
+          "hi": "रोपड़"
+        },
+        "C": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "D": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Dholavira is located on Khadir Bet in the Kutch region.",
+      "explanation_hi": "धोलावीरा कच्छ क्षेत्र के खदिर बेट पर स्थित है।"
+    },
+    {
+      "id": "HIST-01-137",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which Harappan site is associated with Gujarat's Kutch region?",
+      "question_hi": "सही उत्तर चुनें: गुजरात के कच्छ क्षेत्र से कौन-सा हड़प्पाई स्थल जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Ropar",
+          "hi": "रोपड़"
+        },
+        "B": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "C": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "D": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Dholavira is located on Khadir Bet in the Kutch region.",
+      "explanation_hi": "धोलावीरा कच्छ क्षेत्र के खदिर बेट पर स्थित है।"
+    },
+    {
+      "id": "HIST-01-138",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which Harappan site is associated with Gujarat's Kutch region?",
+      "question_hi": "सही विकल्प पहचानें। गुजरात के कच्छ क्षेत्र से कौन-सा हड़प्पाई स्थल जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "B": {
+          "en": "Ropar",
+          "hi": "रोपड़"
+        },
+        "C": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "D": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        }
+      },
+      "answer": "D",
+      "explanation_en": "Dholavira is located on Khadir Bet in the Kutch region.",
+      "explanation_hi": "धोलावीरा कच्छ क्षेत्र के खदिर बेट पर स्थित है।"
+    },
+    {
+      "id": "HIST-01-139",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which Harappan site is associated with the Ghaggar-Hakra region?",
+      "question_hi": "घग्गर-हकरा क्षेत्र से कौन-सा हड़प्पाई स्थल जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "B": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "C": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "D": {
+          "en": "Sutkagen-dor",
+          "hi": "सुत्कागेन-दोर"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Kalibangan is located in the Ghaggar valley region.",
+      "explanation_hi": "कालीबंगा घग्गर घाटी क्षेत्र में स्थित है।"
+    },
+    {
+      "id": "HIST-01-140",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which Harappan site is associated with the Ghaggar-Hakra region?",
+      "question_hi": "सही उत्तर चुनें: घग्गर-हकरा क्षेत्र से कौन-सा हड़प्पाई स्थल जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "B": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "C": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "D": {
+          "en": "Sutkagen-dor",
+          "hi": "सुत्कागेन-दोर"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Kalibangan is located in the Ghaggar valley region.",
+      "explanation_hi": "कालीबंगा घग्गर घाटी क्षेत्र में स्थित है।"
+    },
+    {
+      "id": "HIST-01-141",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which Harappan site is associated with the Ghaggar-Hakra region?",
+      "question_hi": "सही विकल्प पहचानें। घग्गर-हकरा क्षेत्र से कौन-सा हड़प्पाई स्थल जुड़ा है?",
+      "options": {
+        "A": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "B": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        "C": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "D": {
+          "en": "Sutkagen-dor",
+          "hi": "सुत्कागेन-दोर"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Kalibangan is located in the Ghaggar valley region.",
+      "explanation_hi": "कालीबंगा घग्गर घाटी क्षेत्र में स्थित है।"
+    },
+    {
+      "id": "HIST-01-142",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What does the presence of craft workshops indicate?",
+      "question_hi": "शिल्प कार्यशालाओं की उपस्थिति किस बात का संकेत देती है?",
+      "options": {
+        "A": {
+          "en": "No trade",
+          "hi": "व्यापार का अभाव"
+        },
+        "B": {
+          "en": "No settled life",
+          "hi": "स्थायी जीवन का अभाव"
+        },
+        "C": {
+          "en": "Specialised production",
+          "hi": "विशेषीकृत उत्पादन"
+        },
+        "D": {
+          "en": "Only hunting economy",
+          "hi": "केवल शिकार आधारित अर्थव्यवस्था"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Workshops indicate specialised craft activities.",
+      "explanation_hi": "कार्यशालाएँ विशेषीकृत शिल्प गतिविधियों का संकेत देती हैं।"
+    },
+    {
+      "id": "HIST-01-143",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What does the presence of craft workshops indicate?",
+      "question_hi": "सही उत्तर चुनें: शिल्प कार्यशालाओं की उपस्थिति किस बात का संकेत देती है?",
+      "options": {
+        "A": {
+          "en": "Specialised production",
+          "hi": "विशेषीकृत उत्पादन"
+        },
+        "B": {
+          "en": "No settled life",
+          "hi": "स्थायी जीवन का अभाव"
+        },
+        "C": {
+          "en": "Only hunting economy",
+          "hi": "केवल शिकार आधारित अर्थव्यवस्था"
+        },
+        "D": {
+          "en": "No trade",
+          "hi": "व्यापार का अभाव"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Workshops indicate specialised craft activities.",
+      "explanation_hi": "कार्यशालाएँ विशेषीकृत शिल्प गतिविधियों का संकेत देती हैं।"
+    },
+    {
+      "id": "HIST-01-144",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What does the presence of craft workshops indicate?",
+      "question_hi": "सही विकल्प पहचानें। शिल्प कार्यशालाओं की उपस्थिति किस बात का संकेत देती है?",
+      "options": {
+        "A": {
+          "en": "Specialised production",
+          "hi": "विशेषीकृत उत्पादन"
+        },
+        "B": {
+          "en": "No settled life",
+          "hi": "स्थायी जीवन का अभाव"
+        },
+        "C": {
+          "en": "No trade",
+          "hi": "व्यापार का अभाव"
+        },
+        "D": {
+          "en": "Only hunting economy",
+          "hi": "केवल शिकार आधारित अर्थव्यवस्था"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Workshops indicate specialised craft activities.",
+      "explanation_hi": "कार्यशालाएँ विशेषीकृत शिल्प गतिविधियों का संकेत देती हैं।"
+    },
+    {
+      "id": "HIST-01-145",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Which of these was a Harappan craft product?",
+      "question_hi": "इनमें से कौन हड़प्पाई शिल्प उत्पाद था?",
+      "options": {
+        "A": {
+          "en": "Porcelain cups",
+          "hi": "चीनी मिट्टी के कप"
+        },
+        "B": {
+          "en": "Steel engines",
+          "hi": "स्टील इंजन"
+        },
+        "C": {
+          "en": "Beads",
+          "hi": "मनके"
+        },
+        "D": {
+          "en": "Printed books",
+          "hi": "मुद्रित पुस्तकें"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Harappan artisans produced beads from stones and other materials.",
+      "explanation_hi": "हड़प्पाई कारीगर पत्थरों और अन्य पदार्थों से मनके बनाते थे।"
+    },
+    {
+      "id": "HIST-01-146",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: Which of these was a Harappan craft product?",
+      "question_hi": "सही उत्तर चुनें: इनमें से कौन हड़प्पाई शिल्प उत्पाद था?",
+      "options": {
+        "A": {
+          "en": "Beads",
+          "hi": "मनके"
+        },
+        "B": {
+          "en": "Steel engines",
+          "hi": "स्टील इंजन"
+        },
+        "C": {
+          "en": "Porcelain cups",
+          "hi": "चीनी मिट्टी के कप"
+        },
+        "D": {
+          "en": "Printed books",
+          "hi": "मुद्रित पुस्तकें"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Harappan artisans produced beads from stones and other materials.",
+      "explanation_hi": "हड़प्पाई कारीगर पत्थरों और अन्य पदार्थों से मनके बनाते थे।"
+    },
+    {
+      "id": "HIST-01-147",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. Which of these was a Harappan craft product?",
+      "question_hi": "सही विकल्प पहचानें। इनमें से कौन हड़प्पाई शिल्प उत्पाद था?",
+      "options": {
+        "A": {
+          "en": "Steel engines",
+          "hi": "स्टील इंजन"
+        },
+        "B": {
+          "en": "Printed books",
+          "hi": "मुद्रित पुस्तकें"
+        },
+        "C": {
+          "en": "Beads",
+          "hi": "मनके"
+        },
+        "D": {
+          "en": "Porcelain cups",
+          "hi": "चीनी मिट्टी के कप"
+        }
+      },
+      "answer": "C",
+      "explanation_en": "Harappan artisans produced beads from stones and other materials.",
+      "explanation_hi": "हड़प्पाई कारीगर पत्थरों और अन्य पदार्थों से मनके बनाते थे।"
+    },
+    {
+      "id": "HIST-01-148",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "What do seals and sealings help historians understand?",
+      "question_hi": "मुहरें और मुहर-छाप इतिहासकारों को क्या समझने में मदद करती हैं?",
+      "options": {
+        "A": {
+          "en": "Modern elections",
+          "hi": "आधुनिक चुनाव"
+        },
+        "B": {
+          "en": "Trade and administrative practices",
+          "hi": "व्यापार और प्रशासनिक प्रथाएँ"
+        },
+        "C": {
+          "en": "Printing presses",
+          "hi": "छापाखाने"
+        },
+        "D": {
+          "en": "Railway timetables",
+          "hi": "रेलवे समय-सारणी"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Seals and sealings are important evidence for exchange and administration.",
+      "explanation_hi": "मुहरें और मुहर-छाप विनिमय तथा प्रशासन के महत्वपूर्ण साक्ष्य हैं।"
+    },
+    {
+      "id": "HIST-01-149",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Choose the correct answer: What do seals and sealings help historians understand?",
+      "question_hi": "सही उत्तर चुनें: मुहरें और मुहर-छाप इतिहासकारों को क्या समझने में मदद करती हैं?",
+      "options": {
+        "A": {
+          "en": "Trade and administrative practices",
+          "hi": "व्यापार और प्रशासनिक प्रथाएँ"
+        },
+        "B": {
+          "en": "Modern elections",
+          "hi": "आधुनिक चुनाव"
+        },
+        "C": {
+          "en": "Printing presses",
+          "hi": "छापाखाने"
+        },
+        "D": {
+          "en": "Railway timetables",
+          "hi": "रेलवे समय-सारणी"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Seals and sealings are important evidence for exchange and administration.",
+      "explanation_hi": "मुहरें और मुहर-छाप विनिमय तथा प्रशासन के महत्वपूर्ण साक्ष्य हैं।"
+    },
+    {
+      "id": "HIST-01-150",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original board-style practice",
+      "exam_year": null,
+      "source_note": null,
+      "question_en": "Identify the correct option. What do seals and sealings help historians understand?",
+      "question_hi": "सही विकल्प पहचानें। मुहरें और मुहर-छाप इतिहासकारों को क्या समझने में मदद करती हैं?",
+      "options": {
+        "A": {
+          "en": "Printing presses",
+          "hi": "छापाखाने"
+        },
+        "B": {
+          "en": "Trade and administrative practices",
+          "hi": "व्यापार और प्रशासनिक प्रथाएँ"
+        },
+        "C": {
+          "en": "Modern elections",
+          "hi": "आधुनिक चुनाव"
+        },
+        "D": {
+          "en": "Railway timetables",
+          "hi": "रेलवे समय-सारणी"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Seals and sealings are important evidence for exchange and administration.",
+      "explanation_hi": "मुहरें और मुहर-छाप विनिमय तथा प्रशासन के महत्वपूर्ण साक्ष्य हैं।"
+    }
+  ]
+}
