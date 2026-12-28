@@ -1,0 +1,318 @@
+{
+  "app": "DEEPAK BSEB",
+  "class": 12,
+  "board": "Bihar School Examination Board",
+  "language": [
+    "English",
+    "Hindi"
+  ],
+  "subject": "History",
+  "chapter": "Bricks, Beads and Bones",
+  "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+  "batch": 1,
+  "questions_in_this_batch": 10,
+  "target_questions_per_chapter": 150,
+  "note": "Original bilingual practice questions. Not verified Bihar Board previous-year questions.",
+  "questions": [
+    {
+      "id": "HIST-01-001",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original practice",
+      "question_en": "The Great Bath was discovered at which Harappan site?",
+      "question_hi": "विशाल स्नानागार की खोज किस हड़प्पाई स्थल पर हुई थी?",
+      "options": {
+        "A": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        "B": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "C": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "D": {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "The Great Bath is a famous structure found at Mohenjo-daro.",
+      "explanation_hi": "विशाल स्नानागार मोहनजोदड़ो में मिला एक प्रसिद्ध निर्माण है।"
+    },
+    {
+      "id": "HIST-01-002",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original practice",
+      "question_en": "Which material was commonly used to make Harappan seals?",
+      "question_hi": "हड़प्पाई मुहरें सामान्यतः किस पदार्थ से बनाई जाती थीं?",
+      "options": {
+        "A": {
+          "en": "Steatite",
+          "hi": "सेलखड़ी"
+        },
+        "B": {
+          "en": "Iron",
+          "hi": "लोहा"
+        },
+        "C": {
+          "en": "Gold",
+          "hi": "सोना"
+        },
+        "D": {
+          "en": "Silver",
+          "hi": "चाँदी"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Many Harappan seals were made from steatite, a soft stone.",
+      "explanation_hi": "कई हड़प्पाई मुहरें सेलखड़ी नामक मुलायम पत्थर से बनाई जाती थीं।"
+    },
+    {
+      "id": "HIST-01-003",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original practice",
+      "question_en": "The Harappan civilisation is also known as the:",
+      "question_hi": "हड़प्पा सभ्यता को किस अन्य नाम से भी जाना जाता है?",
+      "options": {
+        "A": {
+          "en": "Vedic civilisation",
+          "hi": "वैदिक सभ्यता"
+        },
+        "B": {
+          "en": "Indus Valley civilisation",
+          "hi": "सिंधु घाटी सभ्यता"
+        },
+        "C": {
+          "en": "Gangetic civilisation",
+          "hi": "गंगा घाटी सभ्यता"
+        },
+        "D": {
+          "en": "Megalithic civilisation",
+          "hi": "महापाषाण सभ्यता"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "It is commonly called the Indus Valley civilisation because many major sites lie in the Indus region.",
+      "explanation_hi": "इसे सिंधु घाटी सभ्यता कहा जाता है क्योंकि इसके कई प्रमुख स्थल सिंधु क्षेत्र में स्थित हैं।"
+    },
+    {
+      "id": "HIST-01-004",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original practice",
+      "question_en": "Which Harappan site is famous for its dockyard?",
+      "question_hi": "कौन-सा हड़प्पाई स्थल अपने गोदीवाड़े के लिए प्रसिद्ध है?",
+      "options": {
+        "A": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "B": {
+          "en": "Banawali",
+          "hi": "बनावली"
+        },
+        "C": {
+          "en": "Ropar",
+          "hi": "रोपड़"
+        },
+        "D": {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Lothal in present-day Gujarat is known for a structure interpreted as a dockyard.",
+      "explanation_hi": "वर्तमान गुजरात में स्थित लोथल एक ऐसे निर्माण के लिए प्रसिद्ध है जिसे गोदीवाड़ा माना जाता है।"
+    },
+    {
+      "id": "HIST-01-005",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original practice",
+      "question_en": "Which feature is strongly associated with many Harappan cities?",
+      "question_hi": "कई हड़प्पाई नगरों की प्रमुख विशेषता क्या थी?",
+      "options": {
+        "A": {
+          "en": "Planned streets and drainage",
+          "hi": "नियोजित सड़कें और जल-निकासी"
+        },
+        "B": {
+          "en": "Large stone temples",
+          "hi": "बड़े पत्थर के मंदिर"
+        },
+        "C": {
+          "en": "鉄 railway lines",
+          "hi": "लोहे की रेल लाइनें"
+        },
+        "D": {
+          "en": "Modern concrete bridges",
+          "hi": "आधुनिक कंक्रीट पुल"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Many Harappan settlements had planned streets and carefully constructed drainage systems.",
+      "explanation_hi": "कई हड़प्पाई बस्तियों में नियोजित सड़कें और व्यवस्थित जल-निकासी प्रणालियाँ थीं।"
+    },
+    {
+      "id": "HIST-01-006",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original practice",
+      "question_en": "Who is generally credited with the discovery of Harappa in 1921?",
+      "question_hi": "1921 में हड़प्पा की खोज का श्रेय सामान्यतः किसे दिया जाता है?",
+      "options": {
+        "A": {
+          "en": "R. D. Banerji",
+          "hi": "राखालदास बनर्जी"
+        },
+        "B": {
+          "en": "Daya Ram Sahni",
+          "hi": "दयाराम साहनी"
+        },
+        "C": {
+          "en": "John Marshall",
+          "hi": "जॉन मार्शल"
+        },
+        "D": {
+          "en": "Mortimer Wheeler",
+          "hi": "मोर्टिमर व्हीलर"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Daya Ram Sahni led the excavations at Harappa in 1921.",
+      "explanation_hi": "दयाराम साहनी ने 1921 में हड़प्पा में उत्खनन का नेतृत्व किया था।"
+    },
+    {
+      "id": "HIST-01-007",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original practice",
+      "question_en": "Which Harappan site is located in present-day Pakistan and was a major urban centre?",
+      "question_hi": "वर्तमान पाकिस्तान में स्थित कौन-सा हड़प्पाई स्थल एक प्रमुख नगर केंद्र था?",
+      "options": {
+        "A": {
+          "en": "Dholavira",
+          "hi": "धोलावीरा"
+        },
+        "B": {
+          "en": "Mohenjo-daro",
+          "hi": "मोहनजोदड़ो"
+        },
+        "C": {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        "D": {
+          "en": "Rakhigarhi",
+          "hi": "राखीगढ़ी"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Mohenjo-daro is in Sindh, Pakistan, and was one of the major Harappan cities.",
+      "explanation_hi": "मोहनजोदड़ो पाकिस्तान के सिंध क्षेत्र में स्थित था और हड़प्पा सभ्यता के प्रमुख नगरों में से एक था।"
+    },
+    {
+      "id": "HIST-01-008",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original practice",
+      "question_en": "What was a common material used for making Harappan bricks?",
+      "question_hi": "हड़प्पाई ईंटें बनाने में सामान्यतः किस सामग्री का उपयोग होता था?",
+      "options": {
+        "A": {
+          "en": "Baked clay",
+          "hi": "पकी हुई मिट्टी"
+        },
+        "B": {
+          "en": "Marble",
+          "hi": "संगमरमर"
+        },
+        "C": {
+          "en": "Granite",
+          "hi": "ग्रेनाइट"
+        },
+        "D": {
+          "en": "Plastic",
+          "hi": "प्लास्टिक"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "Baked bricks were widely used in important Harappan buildings.",
+      "explanation_hi": "हड़प्पाई सभ्यता की महत्वपूर्ण इमारतों में पकी हुई ईंटों का व्यापक उपयोग होता था।"
+    },
+    {
+      "id": "HIST-01-009",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original practice",
+      "question_en": "Which animal is frequently depicted on Harappan seals?",
+      "question_hi": "हड़प्पाई मुहरों पर किस पशु का चित्र अक्सर मिलता है?",
+      "options": {
+        "A": {
+          "en": "Unicorn-like animal",
+          "hi": "एक सींग वाला काल्पनिक पशु"
+        },
+        "B": {
+          "en": "Kangaroo",
+          "hi": "कंगारू"
+        },
+        "C": {
+          "en": "Penguin",
+          "hi": "पेंगुइन"
+        },
+        "D": {
+          "en": "Giraffe",
+          "hi": "जिराफ"
+        }
+      },
+      "answer": "A",
+      "explanation_en": "A one-horned, unicorn-like figure is among the most common motifs on Harappan seals.",
+      "explanation_hi": "एक सींग वाले काल्पनिक पशु की आकृति हड़प्पाई मुहरों पर सबसे सामान्य चित्रों में से है।"
+    },
+    {
+      "id": "HIST-01-010",
+      "subject": "History",
+      "chapter": "Bricks, Beads and Bones",
+      "chapter_hi": "ईंटें, मनके तथा अस्थियाँ",
+      "type": "Original practice",
+      "question_en": "Dholavira is located in which Indian state?",
+      "question_hi": "धोलावीरा भारत के किस राज्य में स्थित है?",
+      "options": {
+        "A": {
+          "en": "Rajasthan",
+          "hi": "राजस्थान"
+        },
+        "B": {
+          "en": "Gujarat",
+          "hi": "गुजरात"
+        },
+        "C": {
+          "en": "Punjab",
+          "hi": "पंजाब"
+        },
+        "D": {
+          "en": "Haryana",
+          "hi": "हरियाणा"
+        }
+      },
+      "answer": "B",
+      "explanation_en": "Dholavira is an important Harappan site in the Kutch region of Gujarat.",
+      "explanation_hi": "धोलावीरा गुजरात के कच्छ क्षेत्र में स्थित एक महत्वपूर्ण हड़प्पाई स्थल है।"
+    }
+  ]
+}
